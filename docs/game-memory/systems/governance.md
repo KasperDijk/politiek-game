@@ -1,4 +1,4 @@
-# Bestuur, partijen en politiek systeem
+﻿# Bestuur, partijen en politiek systeem
 
 **Status:** Grotendeels open; kernrichting voorgesteld.
 
@@ -69,3 +69,4 @@ Deze keten is nodig om onwerkbare beloften, hypocrisie en politieke verantwoorde
 ## Privacy van politieke gegevens
 
 Geheimen zoals coalitieonderhandelingen moeten duidelijk van publieke indicatoren worden gescheiden. Later kan worden uitgewerkt wat intern zichtbaar is, en wat media ontdekken.
+

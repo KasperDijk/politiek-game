@@ -1,4 +1,4 @@
-# Simulatie en wereldindicatoren
+﻿# Simulatie en wereldindicatoren
 
 **Status:** Voorgesteld; geen balanswaarden vastgesteld.
 
@@ -30,9 +30,9 @@ Voor iedere indicator registreer:
 
 Iedere internationale relatie heeft per land ten minste:
 
-- geloof — gedeelde overtuigingen of principes;
-- handel — economische of materiële afhankelijkheid;
-- vriendschap — politiek vertrouwen en samenwerking.
+- geloof  -  gedeelde overtuigingen of principes;
+- handel  -  economische of materiële afhankelijkheid;
+- vriendschap  -  politiek vertrouwen en samenwerking.
 
 Een gebeurtenis wordt door ieder land anders beoordeeld op basis van eigen belangen. Geen universele reputatiescore.
 
@@ -42,10 +42,10 @@ Voorbeeld: een militaire of economische actie kan het ene land schaden, het ande
 
 Gebruik een tweefasenmodel wanneer mogelijk:
 
-1. **Oorzaak** — beleidswijziging of externe gebeurtenis.
-2. **Simulatiereactie** — indicatoren en relaties wijzigen direct, vertraagd of via kettingeffecten.
-3. **Spelerfeedback** — verhaalbericht, kaartvisuele verandering, indicatorwijziging of waarschuwing.
-4. **Vervolg** — verkiezingen, protest, coalitiedruk, sanctie, kans op gebeurtenis.
+1. **Oorzaak**  -  beleidswijziging of externe gebeurtenis.
+2. **Simulatiereactie**  -  indicatoren en relaties wijzigen direct, vertraagd of via kettingeffecten.
+3. **Spelerfeedback**  -  verhaalbericht, kaartvisuele verandering, indicatorwijziging of waarschuwing.
+4. **Vervolg**  -  verkiezingen, protest, coalitiedruk, sanctie, kans op gebeurtenis.
 
 ## Interactievoorbeelden
 
@@ -79,3 +79,5 @@ De kaart moet de staat van de wereld als laag laten zien. Mogelijke lagen:
 - overheidsschaal.
 
 Belangrijke ontwerpgrens: een kaartlaag moet bruikbaar zijn zonder alle beleidsinstrumenten permanent tegelijk te tonen. Ze hoeven niet als knoppen te worden weergegeven.
+
+

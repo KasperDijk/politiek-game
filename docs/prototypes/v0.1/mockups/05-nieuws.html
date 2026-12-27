@@ -1,0 +1,21 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Gevolgen in het nieuws</title><link rel="stylesheet" href="../assets/styles.css"></head><body><header><a class="brand" href="../index.html">Koalysje</a><nav class="nav"><a href="01-overnzicht.html">Standpunten</a><a href="02-beleidskaarten.html">Verkiezing</a><a href="03-coalitiekamer.html">Coalitie</a><a href="04-maandresultaat.html">Dilemma</a><a href="05-nieuws.html">Nieuws</a></nav></header><main class="shell"><div class="topline"><div><div class="month">Fase 5</div><h1>De gevolgen staan in het nieuws</h1></div><span class="tag">Fictief gevolgbericht</span></div><div class="panel" style="margin-bottom:18px"><h2>Waarom dit bericht?</h2><p>Het bericht wordt gekozen uit de combinatie van de coalitie, de concessie en de gekozen beleidsreactie. De bedragen zijn in deze v0.1-demo tijdelijk arbitrair.</p><div class="point-list"><div class="point-row"><span>Coalitiewaarde</span><strong class="point-value" id="coalition-value">0</strong></div><div class="point-row"><span>Concessiewaarde</span><strong class="point-value" id="concession-value">0</strong></div><div class="point-row"><span>Keuzewaarde</span><strong class="point-value" id="choice-value">0</strong></div><div class="point-row"><b>Totale consequentiewaarde</b><strong class="point-value" id="total-value">0</strong></div></div></div><article class="panel crisis"><span class="tag" id="article-tone">Krant</span><h1 id="article-headline">Artikel wordt gekozen</h1><p id="article-summary"></p></article><div class="actions"><a href="01-overnzicht.html"><button class="secondary">Begin opnieuw</button></a><a href="../index.html"><button>Terug naar de start</button></a></div></main><script>
+const coalition=Number(localStorage.getItem('v01CoalitionValue')||0);
+const concession=Number(localStorage.getItem('v01ConcessionValue')||0);
+const choice=Number(localStorage.getItem('v01ChoiceValue')||0);
+const total=coalition+concession+choice;
+const articles=[
+ {value:-10,headline:'Woningplan verdwijnt achter netrapport',summary:'Het net vereist nog een rapport en een winterpauze voordat bouwlocaties kunnen worden aangesloten.',tone:'Bureaucratisch'},
+ {value:5,headline:'Nieuwe woningen krijgen stroomadvies per post',summary:'Bouwprojecten gaan door in kleinere clusters, terwijl gemeenten wachten op een nieuwe netwerkplanning.',tone:'Ironisch'},
+ {value:20,headline:'Kabinet opent energieloket zonder stroom',summary:'Het nieuwe loket ontvangt dagelijks vragen over gebouwen die nog op een aansluiting wachten.',tone:'Absurd'}
+];
+let selected=articles[0];let distance=Math.abs(total-selected.value);
+articles.forEach(article=>{const next=Math.abs(total-article.value);if(next<distance){selected=article;distance=next}});
+const format=v=>(v>0?'+' :'')+v;
+document.querySelector('#coalition-value').textContent=format(coalition);
+document.querySelector('#concession-value').textContent=format(concession);
+document.querySelector('#choice-value').textContent=format(choice);
+document.querySelector('#total-value').textContent=format(total);
+document.querySelector('#article-tone').textContent=selected.tone;
+document.querySelector('#article-headline').textContent=selected.headline;
+document.querySelector('#article-summary').textContent=selected.summary;
+</script></body></html>

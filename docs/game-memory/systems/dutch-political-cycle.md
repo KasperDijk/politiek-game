@@ -1,4 +1,4 @@
-# Nederlandse politieke cyclus
+﻿# Nederlandse politieke cyclus
 
 **Status:** Onderzoeksgebonden ontwerptransformatie.
 
@@ -77,3 +77,4 @@ De kerntaken blijven wel waarneembaar:
 - Tweede Kamer, nieuw kabinet: https://www.tweedekamer.nl/zo-werkt-de-kamer/wat-gebeurt-er-met-mijn-stem/nieuw-kabinet-presenteert-regeerakkoord
 
 Geraadpleegd op 27 december 2026.
+

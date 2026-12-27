@@ -1,4 +1,4 @@
-# Onderzoek onder het ontwerpkader
+﻿# Onderzoek onder het ontwerpkader
 
 **Status:** Samengevat bronmateriaal; geen bron wordt als bewijs voor politieke realiteit gepresenteerd.
 
@@ -48,7 +48,7 @@ Dit document vertaalt algemene gameontwerpkaders naar dit project. De concepten 
 
 ## Voorkomende tegenstrijdigheden
 
-- “Alles beïnvloedt elkaar” moet leesbaar blijven als thematisch systeemprincipe, niet als fysiek totaalverbonden netwerk.
+- â€œAlles beïnvloedt elkaarâ€ moet leesbaar blijven als thematisch systeemprincipe, niet als fysiek totaalverbonden netwerk.
 - Progressieve onthulling moet details verbergen, niet de belangrijkste afruil.
 - Moeilijkheid mag niet alleen worden verhoogd door meer gelijktijdige systemen;
 - De kaart mag geen primaire bron van feitelijke claims zijn;
@@ -69,3 +69,4 @@ Dit document vertaalt algemene gameontwerpkaders naar dit project. De concepten 
 - Nielsen usabilityheuristieken: https://www.nngroup.com/articles/ten-usability-heuristics/
 - Nielsen Norman Group, usabilitydefinitie: https://www.nngroup.com/articles/usability-101-introduction-to-usability/
 - Costikyan, meaningful play, 2002: https://gamestudies.org/0201/articles/costikyan
+

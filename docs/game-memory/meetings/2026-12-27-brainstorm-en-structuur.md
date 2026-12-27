@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026
+﻿# Vergader-notities  -  27 december 2026
 
 **Status:** Samenvatting van gesprek, redeneringen en open vragen.
 
@@ -13,9 +13,9 @@
 
 ## Vastgelegde kernkeuzes
 
-- De game gebruikt een maandelijkse kernlus: inzicht → keuze → gevolg → leren.
+- De game gebruikt een maandelijkse kernlus: inzicht â†’ keuze â†’ gevolg â†’ leren.
 - Eén centrale crisis krijgt prioriteit; andere dilemma's worden geparkeerd.
-- “Draaiknop” is een metafoor; de daadwerkelijke visuele representatie is open.
+- â€œDraaiknopâ€ is een metafoor; de daadwerkelijke visuele representatie is open.
 - Standpunten, visie en dogma's worden bepaald vóór verkiezingen.
 - Coalitieconcessies beïnvloeden partijgewicht, geloofwaardigheid en uitvoeringsruimte.
 - De primaire doelgroep is spelers van strategie- en simulatiespellen.
@@ -107,3 +107,5 @@ Een slechte keuze hoeft niet overal het laagste resultaat te geven. Het belangri
 - Voeg drie keuzecategorien toe aan elk dilemma.
 - Bepaal wat uitvoering, geloofwaardigheid en partijgewicht exact doen.
 - Gebruik meeting-notities om latere discussie te herkennen voordat besluiten worden omgezet in het permanente geheugen.
+
+

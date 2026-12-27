@@ -1,4 +1,4 @@
-# Standpuntpunten
+﻿# Standpuntpunten
 
 **Status:** V0.1-regel; waarden zijn voorlopig.
 
@@ -16,18 +16,18 @@ Het puntensysteem maakt een eerdere identiteit later gevolgelijk:
 
 V0.1 gebruikt vier categorieën:
 
-- `public` — publieke uitvoering;
-- `wonen` — woningbeleid;
-- `tax` — geen belastingstijging;
-- `migration` — migratiebeheer.
+- `public`  -  publieke uitvoering;
+- `wonen`  -  woningbeleid;
+- `tax`  -  geen belastingstijging;
+- `migration`  -  migratiebeheer.
 
 Voorbeeldstandpunten:
 
 | Standpunt | Publiek | Wonen | Belastingsruimte | Migratie |
 |---|---:|---:|---:|---:|
-| Publieke basis | +2 | +1 | 0 | 0 |
+| Sterke publieke basis | +2 | +1 | -1 | -1 |
 | Bouwtempo | 0 | +3 | -1 | 0 |
-| Strenge asielgrens | 0 | 0 | 0 | +3 |
+| Beheers migratie aantoonbaar | -1 | -1 | 0 | +3 |
 | Geen extra belastingen | -2 | 0 | +3 | 0 |
 
 ## Later keuzeeffect
@@ -65,3 +65,5 @@ Het systeem moet verklaren:
 - Geen categorie krijgt een universele bonus.
 - Een belangrijke latere keuze heeft een direct zichtbaar standpunt-effect.
 - Punten moeten altijd terug te volgen zijn naar de gekozen kaart.
+
+

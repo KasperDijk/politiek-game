@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026: herschreven persiflages
+﻿# Vergader-notities  -  27 december 2026: herschreven persiflages
 
 ## Besluit
 
@@ -28,6 +28,8 @@ Een tekst werd geschrapt wanneer zij:
 
 De nieuwe catalogus bevat twee of drie spelkeuzes per bron-dilemma, met expliciete directe, vertraagde of uitvoeringsgevolgen.
 
-Op 27 december 2026 is de schrijfwijzer daarna volledig herschreven met natuurlijke Nederlandse taalregels. De bestaande 20 persiflages zijn direct volgens die nieuwe regels herschreven en gecontroleerd op CSV-koppelingen.
+Op 27 december 2026 is de schrijfwijzer daarna volledig herschreven voor geloofwaardige fictieve gamecontent met natuurlijke Nederlandse taalregels. De bestaande 20 persiflages zijn direct volgens die nieuwe regels herschreven en gecontroleerd op CSV-koppelingen.
 
 De catalogus maakt nog geen finale gameplay-opties. Partijvoorkeuren, kosten en effectwaarden moeten later worden gekoppeld aan het spelersysteem.
+
+

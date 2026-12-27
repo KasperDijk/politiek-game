@@ -1,4 +1,4 @@
-# Ontwikkeling, toegankelijkheid en roadmap
+﻿# Ontwikkeling, toegankelijkheid en roadmap
 
 **Status:** Voorgesteld.
 
@@ -43,9 +43,9 @@ Moeten tot later worden onthuld:
 
 Open voorstel: technische en inhoudelijke moeilijkheid kunnen apart worden ingesteld:
 
-- Easy — minder complexe mechanismen, eenvoudige dilemma's;
-- Normal — gebalanceerd, begrijpelijke politieke diepgang;
-- Hard — meer afhankelijkheden en complexere dossiers.
+- Easy  -  minder complexe mechanismen, eenvoudige dilemma's;
+- Normal  -  gebalanceerd, begrijpelijke politieke diepgang;
+- Hard  -  meer afhankelijkheden en complexere dossiers.
 
 ## Validatie
 
@@ -59,13 +59,13 @@ Voor gameplayfeatures zijn minimaal relevant:
 
 ## Roadmaprichting
 
-1. **Verticale slice** — maandronde, centrale crisis, geparkeerde dilemma's, enkele beleidsinstrumenten met directe en vertraagde gevolgen en een open visuele representatie, partijidentiteitsfeedback en één coalitieconcessie.
-2. **Beleidsensimulatie** — indicatoren, vertragingen, kettingeffecten en feedback.
-3. **Politiek systeem** — partijen, stemmen, geloofwaardigheid en coalities.
-4. **Verhaal en satire** — dilemma's, schandalen, beloftes en groepreacties.
-5. **Geopolitiek** — geloof, handel, vriendschap en kettingreacties.
-6. **Campagnekaartspel** — alleen na stabiele basis.
-7. **Contentuitbreiding** — meer gebieden, groepen, partijen en gebeurtenissen.
+1. **Verticale slice**  -  maandronde, centrale crisis, geparkeerde dilemma's, enkele beleidsinstrumenten met directe en vertraagde gevolgen en een open visuele representatie, partijidentiteitsfeedback en één coalitieconcessie.
+2. **Beleidsensimulatie**  -  indicatoren, vertragingen, kettingeffecten en feedback.
+3. **Politiek systeem**  -  partijen, stemmen, geloofwaardigheid en coalities.
+4. **Verhaal en satire**  -  dilemma's, schandalen, beloftes en groepreacties.
+5. **Geopolitiek**  -  geloof, handel, vriendschap en kettingreacties.
+6. **Campagnekaartspel**  -  alleen na stabiele basis.
+7. **Contentuitbreiding**  -  meer gebieden, groepen, partijen en gebeurtenissen.
 
 ## Open technische keuzes
 
@@ -76,3 +76,5 @@ Voor gameplayfeatures zijn minimaal relevant:
 - teststack;
 - dataopslag voor wereld- en inhoudconfiguratie;
 - locale/tekststructuur.
+
+

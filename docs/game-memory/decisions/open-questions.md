@@ -1,4 +1,4 @@
-# Open ontwerpvragen
+﻿# Open ontwerpvragen
 
 ## Must decide before implementation
 
@@ -23,7 +23,7 @@
 - [ ] Wat zijn de absolute kernindicatoren voor een eerste speelbare simulatie?
 - [ ] Welke minimumset beleidsinstrumenten maakt het kernspel interessant? Hoe kunnen die anders dan als knoppen worden gevisualiseerd?
 - [ ] Welk klein set indicatoren bewijst dat een keuze betekenisvol is zonder de financiële, maatschappelijke en electorale dimensie te veel te vervagen?
-- [ ] Welke vaste vertragingen—direct, één, twee of vier maanden—zijn het meest leerbaar in V1?
+- [ ] Welke vaste vertragingen - direct, één, twee of vier maanden - zijn het meest leerbaar in V1?
 - [ ] Welke beginwaarden voorkomen dominante ideologische of begrotingsstrategieën?
 - [ ] Hoeveel partijen en maatschappelijke groepen zijn nodig voor een geloofwaardig maar beheersbaar coalitiescenario?
 - [ ] Hoe worden vertraagde gevolgen gemodelleerd?
@@ -47,7 +47,10 @@
 
 - [ ] Hoeveel partijen worden in versie 1 ondersteund? Ten minste drie coalitiepartners naast minder relevante partijopties wordt onderzocht.
 - [ ] Welk minimaal en maximaal partijgewicht maakt samenwerking, blokkade of weigering interessant zonder binair te worden?
+- [ ] Welke definitieve formule bepaalt in fase 5 de coalitie-, concessie- en keuzewaarde van een consequentieartikel?
 - [ ] Welke concrete concessies worden aangeboden door een goede, pragmatische en onwelgevallige coalitiepartner?
+- [ ] Hoe ziet een volledig voorbeeld-coalitieakkoord eruit met standpunten, dogma's, concessies, uitzonderingen, uitvoeringsvoorwaarden en blokkades?
+- [ ] Welke positieve en negatieve partijstandpunten krijgt iedere voorbeeldpartner in de coalitiebouwer?
 - [ ] Zijn zeven instrumenten genoeg voor V1, of kunnen zorg, werk en veiligheid worden samengevoegd zodat de papieren lus vier echte hoofdinstrumenten heeft?
 - [ ] Moeten partijscores op instrumenten gefixeerd worden, of dynamisch per partijleider, verkiezingsprogramma en coalitie-akkoord?
 - [ ] Welke standpunten zijn te politiek specifiek om satirische fictieve namen te geven, en welke blijven herkenbaar als Nederlandse inspiratie?
@@ -70,3 +73,5 @@ Gebruik voor elk twijfelpunt het kleinste testbare experiment:
 2. Speel drie scenario's met tegengestelde standen.
 3. Laat zien of een speler oorzaken begrijpt zonder uitleg over formules.
 4. Voeg pas een tweede kettinglaag toe als versie één begrijpelijk is.
+
+

@@ -1,275 +1,187 @@
-﻿# Schrijfwijzer voor humor en dialoog
+﻿# Schrijfwijzer voor fictieve persiflage-dilemma's
 
-**Status:** Vastgesteld voor contentcreatie
+**Status:** Vastgesteld voor het schrijven van probleemcontent
 
-## Hoofddoel
+## Doel
 
-Schrijf korte, natuurlijke en speelse Nederlandse teksten die begrijpelijk blijven in een game-interface.
+Schrijf het fictieve politieke probleem dat de speler moet oplossen of afwegen.
 
-Een goede tekst is:
+De echte dilemma's zijn alleen een inspiratiebron. De speler krijgt niet het echte onderwerp, maar een volledig fictief probleem binnen de spelwereld. Dat probleem is het startpunt van een besluit. Het is de kwestie zelf, niet de latere mediabeschrijving van de gevolgen.
 
-1. grammaticaal correct;
-2. in één lezing begrijpelijk;
-3. duidelijk verbonden aan het politieke of maatschappelijke dilemma;
-4. grappig zonder een uitleg na te laten;
-5. kort genoeg voor een kaart, knop, melding of titel.
+Persiflages moeten politiek geloofwaardig genoeg zijn om een dilemma te vormen, maar mogen satirisch, hyperbolisch of bureaucratisch overkomen. Humor hoort in de problematiek, partijen, belangen of uitvoeringsregels — niet als losse grap in een latere krantentekst.
 
-Als een tekst slecht klinkt, onjuist is of een vreemde constructie gebruikt, geldt automatisch: herschrijf hem of verwijder hem. Maak nooit een grap met de leesfout als bescherming.
+De speler ziet geen bronverwijzing, geen duiding van “dit komt uit het echte leven” en geen uitleg dat een tekst satire is.
 
-## Grondregel
+## Twee lagen
 
-Humor staat los van de spelmechaniek.
+### 1. Echte dilemmas als input
 
-- Mechaniek: “Woningbouw +8; natuurkwaliteit -3.”
-- Humor: “De natuur krijgt een bouwvergunning, maar wel eerst in de wachtrij.”
+De map `real-dilemmas` bevat echte of erkende maatschappelijke tegenstellingen. Deze records:
 
-De speler moet ook zonder de humorregel begrijpen wat hij kiest en wat er verandert. Leg een grap nooit uit met een extra zin.
+- worden door niemand direct in de game getoond;
+- dienen alleen als onderwerp, bron en redactionele basis;
+- krijgen `used=0` zolang er nog geen persiflage uit is geschreven;
+- krijgen `used=1` zodra er tenminste één persiflage-dilemma uit is ontwikkeld.
 
-## Nederlandse taalregels
+### 2. Persiflages als fictieve gamecontent
 
-### Hard vereiste
+De map `persiflage` bevat speelbare fictieve dilemma's.
 
-- Gebruik bestaande Nederlandse woorden in natuurlijke woordvolgorde.
-- Controleer onderwerp, werkwoord, lidwoord, meervoud en de juiste tijd.
-- Gebruik geen willekeurige samenstellingen, pseudo-ambtelijke woorden of brokstukken van andere zinnen.
-- Gebruik geen onbestaande acroniemen of verzonnen bureaucratische jargon zonder duidelijke betekenis.
-- Vermijd woorden die alleen lijken te klinken als Nederlands of automatisch zijn vertaald.
-- Schrijf geen te lange zin om een korte grap te maken.
-- Lees iedere tekst hardop.
+Een persiflage-dilemma:
 
-### Voorkeur
+- heeft een geloofwaardige fictieve titel;
+- beschrijft een politiek probleem dat nog opgelost moet worden;
+- toont welke partijen, groepen of actoren erbij betrokken zijn;
+- laat een duidelijke afruil zien;
+- biedt minimaal twee mogelijke oplossingsrichtingen;
+- mag subtiele of expliciete humor bevatten binnen de problematiek;
+- beschrijft geen nieuwsbericht over reeds bekende gevolgen;
+- beschrijft geen uiteindelijke balans-, kranten- of verkiezingsuitslag;
+- mag nooit als losse grap aan de speler worden gepresenteerd.
 
-- Actieve formuleringen: “Het kabinet voert minder controle uit” in plaats van “Minder controle wordt door het kabinet uitgevoerd.”
-- Concrete zelfstandige naamwoorden: “loket”, “vergunning”, “woning”, “boer”, “begroting”, “kamer”.
-- Bekende werkwoorden: “uitstellen”, “versnellen”, “verbreden”, “beperken”, “vergelijken”, “toezeggen”.
-- Eén hoofdgedachte per regel.
-- Een natuurlijke spreektaal op volwassen niveau.
+De speler hoort in deze content niet te weten dat een standpunt afkomstig is uit een echt politiek onderwerp.
 
-### Vermijd
+## Persiflageprincipe
 
-- “Het Meest Bepaalde Meeterbureau”.
-- “Staatshoek”, “werkteloze instroomgarantie” of andere willekeurige fictieve termen zonder functie.
-- Zinnen waarin drie werkwoorden of drie negaties op elkaar volgen.
-- Rijm om het rijm, zoals “bellen in de sellen”.
-- Afleidende Engelse termen wanneer een gewoon Nederlands woord sterker is.
-- Slappe, overdrijvende woordspeling en kinderachtige uitroepen.
+Humor ontstaat uit een geloofwaardige keten:
 
-## Specificiteit en zelf redeneren
+```text
+politieke situatie
++  uitvoeringsverplichting
++  administratieve, economische of juridische tegenkracht
++  overdreven maar logische consequentie
+= fictief, geloofwaardig dilemma
+```
 
-De humor moet voortkomen uit een herkenbare situatie.
+De absurditeit moet dus als gevolg van het systeem of de procedure ontstaan. De humor moet niet alleen in een rare naam, woordspeling of losse punchline zitten.
 
-Een bruikbare volgorde:
+## Toon
 
-1. Noem het echte dilemma neutraal.
-2. Kies het concrete systeemproces dat het sterkst kan worden uitvergroot.
-3. Kies de maatschappelijke of bureaucratische tegenstrijdigheid.
-4. Schrijf één korte observatie of omkering.
-5. Controleer of de tekst ook werkt zonder de rest van de spelwereld.
+Gunstige basistonen:
 
-Voorbeeld:
+- serieus voor het dilemma zelf;
+- droog voor rapporten, besluiten en commissies;
+- bureaucratisch voor procedures en uitzonderingen;
+- ironisch voor de tegenstrijdigheid in het besluit;
+- zeldzaam absurd voor een consequentie die uit het gekozen beleid volgt.
 
-- Dilemma: meer woningen versus natuurbehoud.
-- Proces: elke bouwkeuze vereist meerdere procedures.
-- Omdraaiing: een bouwvergunning krijgt zelfs een aparte natuurvergunning.
-- Bruikbare tekst: “Eerst een bouwvergunning. Dan een vergunning om te bouwen op natuurgronden.”
+Ongewenste tonen:
 
-Dit werkt alleen als de tweede helft inderdaad een mechanisch verschil kan vertegenwoordigen.
+- kinderachtige woordgrappen;
+- slapstick;
+- expliciete grapuitleg;
+- overdreven real-personenimitatie;
+- beledigende termen voor kwetsbare groepen;
+- een zelfverklarend “dit is satire”-taalgebruik.
 
-## Grapconstructie
+## Geschikte structuur
 
-Gebruik één van deze eenvoudige constructies:
+Schrijf elk dilemma als een presentabel probleem:
 
-### 1. Bureaucratische uitwerking
+1. **Titel:** de fictieve politieke kwestie in herkenbare taal.
+2. **Probleembeschrijving:** wat is momenteel mis, vastgelopen of in strijd?
+3. **Betrokken partijen:** wie heeft bezwaar, voordeel of uitvoeringsmacht?
+4. **Politieke afruil:** welke doelen staan tegenover elkaar?
+5. **Keuzecontext:** welke algemene richtingen of concrete acties heeft de speler?
+6. **Vaste uitgangspositie:** waarom is dit al geen neutrale routinebeslissing meer?
 
-Een regelmatige procedure krijgt een logisch maar overdreven gevolg.
+Latere gevolgen, mediareacties en uitslagen horen niet in het dilemmaschrift te staan. Die worden in een latere fase als gevolg van de keuze gegenereerd.
 
-Voorbeeld: “Het ministerie registreert minder regels. Het registratieformulier daarvoor is echter negen pagina’s lang.”
+## Voorbeeld in goede stijl
 
-### 2. Ondersteboven draaien
+### Minder goede maar geloofwaardige voorbeeldtekst
 
-Een ongewilde uitkomst volgt uit een goed bedoelde oplossing.
+**Crisis: De herstalaanvraag**
 
-Voorbeeld: “Het programma beloofde sneller wonen. De snelste weg blijkt een onderzoek naar mogelijke vertragingen.”
+De provincie heeft 14 verzoeken ontvangen voor een nieuwe herstroute. Elke aanvraag moet afzonderlijk worden beoordeeld, maar het ministerie heeft slechts één team dat de aanvragen kan verwerken.
 
-### 3. Ironische precisie
+De gemeente wil om 10.000 woningen te bouwen. Het wacht nu op de uitslag van een toets die pas kan beginnen nadat het ministeriële team beschikbaar is.
 
-Een ambtelijke, zakelijke toon maakt het conflict opvallender.
+**Keuzes:**
 
-Voorbeeld: “De woningen zijn gereed. De toedeling vindt plaats zodra de toedelingscommissie is samengesteld.”
+- Beperk woningbouw tot projecten met een bestaande aanvraag.
+- Geef provincies tijdelijke beslissingsbevoegdheid.
+- Stel een extra commissie in om de wachtrij te beoordelen.
 
-### 4. Persoonlijk karakter
+**Geloofwaardige satirische ondertoon:**
 
-Een partij, ambtenaar of instelling spreekt vanuit een herkenbaar belang.
+De commissie krijgt aanvankelijk als taak om te onderzoeken hoe de wachtrij sneller kan worden verkort. Haar eerste aanbeveling is dat alle gemeenten voortaan één gezamenlijke wachtrij gebruiken.
 
-Voorbeeld: “De bondgenoten willen versterking, maar pas na het officiële begrotingsoverleg.”
+Dit is geen uitroepende grap of een random fictieve naam. Het is een overdreven maar begrijpelijk gevolg van uitvoeringsprocedures.
 
-### 5. Droge observatie
+## Wat een speler niet moet merken
 
-Een precieze observatie met weinig versiering.
+De speler hoeft niet te horen:
 
-Voorbeeld: “Meer toezicht. Minder papier. Minder toezicht voor wie het papier invult.”
+- dat het echte dilemma uit een database komt;
+- dat een ander echt onderwerp als inspiratie dient;
+- dat een tekst letterlijk persiflage is;
+- dat een humorregel achter de woorden zit;
+- dat het doel is om het dilemma minder serieus te maken.
 
-## Teksttypen
+Alleen het problematische, de betrokken belangen en de beschikbare keuzes tellen. De latere gevolgen worden in een apart nieuwssysteem weergegeven.
 
-### Titels
+## Wat een speler wel moet merken
 
-- maximaal 6 woorden;
-- duidelijk onderwerp;
-- geen onbekende naam nodig;
-- geen dubbele punt met uitleg;
-- geen rare eigennaam als alleen grap.
+De speler moet wel kunnen begrijpen:
 
-Goed: “Een vergunning voor de vergunning”
+- welk politiek probleem bestaat;
+- welke maatschappelijke groepen geraakt worden;
+- welke macht of middelen gebruikt worden;
+- welke keuze hij heeft;
+- welke directe prijs wordt gevraagd;
+- welk latere probleem kan ontstaan.
 
-Niet goed: “Het nationale vergunningsdier van het ministerie”
+## Persiflage en realisme
 
-### Keuze of knop
+Een persiflage-dilemma kan iets beklemtonen dat het echte onderwerp herkenbaar maakt, maar het mag niet:
 
-- werkwoord + object;
-- geen dubbele actie;
-- 2 tot 6 woorden.
+- een bestaande echte partij als fictieve partner impliceren;
+- een feitelijke beschuldiging presenteren als waar;
+- een echt incidenteel gevolg als feitelijke uitspraak gebruiken;
+- kwetsbare groepen belachelijk maken;
+- een complex dilemma vervangen door een eenzijdige grap.
 
-Goed:
+## Nederlandse schrijfregels
 
-- “Bouw direct door”
-- “Wacht op onderzoek”
-- “Geef gemeenten meer ruimte”
+- Schrijf volledige zinnen.
+- Gebruik natuurlijke werkwoorden en volgorde.
+- Vermijd rariteiten zoals verzonnen namen zonder politieke functie.
+- Vermijd onlogische taalkundige samenstellingen.
+- Vermijd te veel mededelingen in één zin.
+- Noem een duidelijk beleid, object, persoon of instantie.
+- Lees de tekst als spelbericht in een echte fictieve krant, niet als schets voor een comedyshow.
 
-Niet goed:
+## Afkeurcriteria
 
-- “Maak een oplossing rond het mogelijk bouwen”
-- “Voer de gevraagde ontwikkelingskeuze uit”
+Herschrijf of verwijder het persiflage-dilemma als:
 
-### Keuzebeschrijving
+- het probleem niet duidelijk is;
+- de grap los staat van de politieke problematiek;
+- de tekst alleen grappig wordt door rare woorden;
+- de keuze te willekeurig is;
+- het probleem al als gevolg of nieuwsbericht wordt gepresenteerd;
+- de speler de politieke afruil niet meer ziet;
+- het officiële verhaal als onprofessioneel, kinderachtig of niet geloofwaardig klinkt;
+- er een voetnoot of latere uitleg nodig is om de situatie te begrijpen.
 
-- leg direct uit wat de keuze doet;
-- voeg alleen daarna een droge of ironische draai toe;
-- maximaal 14 woorden.
+## `used`-status
 
-Goed:
+Voor echte dilemma's betekent `used=0`:
 
-- “Sneller bouwen op bestaande aansluitingen.”
-- “De natuur krijgt extra beschermingsgeld, maar bouwtrajecten vertragen.”
+- het onderwerp is ingevoerd;
+- er is nog geen persiflage-dilemma uit geschreven.
 
-Niet goed:
+`used=1` betekent:
 
-- “Bouw op een wijze waardoor het in de bestaande situatie wellicht snel mogelijk wordt.”
+- uit dit echte dilemma is tenminste één fictief persiflage-dilemma gemaakt;
+- het fictieve dossier kan later worden gebruikt in de game;
+- het echte bronrecord wordt niet direct getoond.
 
-### Gevolg
+## Bronnen voor schrijfstijl
 
-Gebruik een feitelijke vorm:
-
-- “Woningbouw +4; begroting -2.”
-- “Besluit komt na 2 maanden.”
-- “Coalitiesteun +12; partijgewicht -4.”
-
-Geen woordgrap in dezelfde regel als een belangrijke berekening.
-
-### Crisismelding
-
-- benoem eerst het probleem;
-- benoem daarna de urgentie;
-- gebruik hooguit één satirische frase.
-
-Goed:
-
-- “Het net is vol. Nieuwe woningen moeten wachten op een nieuwe aansluiting.”
-
-Niet goed:
-
-- “Het net heeft een stroomloze toekomstplanificatie en vraagt om gewilde wachttijd.”
-
-### Coalitiebericht
-
-Formuleer als herkenbare partijzin:
-
-- wie spreekt;
-- wat hij wil;
-- welke tegenprestatie hij vraagt.
-
-Goed:
-
-- “CDA: meer woningruimte voor gemeenten, in ruil voor een landelijk bouwkader.”
-
-Niet goed:
-
-- “CDA: we vinden dat onze bouwconcessie het gemeenschappelijke voorgoed vertegenwoordigt.”
-
-## Toonvariatie
-
-Gebruik afwisselend:
-
-- neutraal voor risico, verlies en urgente zaken;
-- droog voor cijfers en routinebesluiten;
-- ironisch voor tegenstrijdige communicatie;
-- bureaucratisch voor procedures;
-- karaktergedreven voor partijen of coalitieleden;
-- zeldzaam absurd voor een heldere overdreven uitkomst.
-
-Niet iedere regel moet humor bevatten.
-
-Hoe ernstiger de crisis of maatschappelijke schade, hoe directer en neutraler de vormgeving.
-
-## Lezen zonder context
-
-Lees iedere tekst zonder titel, partijprofiel en vorige melding.
-
-De tekst slaagt alleen als:
-
-- het onderwerp direct herkenbaar is;
-- de zin natuurlijk klinkt;
-- er geen onbestaande term nodig is;
-- de humor niet alleen werkt via een echte persoon of partijnaam;
-- de spelkeuze zonder grap nog duidelijk is;
-- er geen tweede zin nodig is om de grap uit te leggen.
-
-## Afkeurtest
-
-Schrap of herschrijf een tekst wanneer:
-
-- er rare werkwoordcombinaties staan;
-- de tekst niet hardop natuurlijk klinkt;
-- de grap een onbegrijpelijke nieuwbedachte term nodig heeft;
-- een acroniem of woordspeling wordt uitgelegd;
-- een kwetsbare groep het doelwit is;
-- satire de belangrijke keuze bedekt;
-- de tekst één opmerking herhaalt die de speler net las;
-- een grap uit een echte partijnaam komt maar zonder die naam niets zegt;
-- een willekeurige absurde naam is gebruikt terwijl het systeemproces zelf al duidelijk genoeg is.
-
-## Herschrijfproces
-
-Bij een slechte tekst:
-
-1. haal alle humor weg;
-2. schrijf een neutrale, grammaticaal correcte basiszin;
-3. voeg één concreet detail toe;
-4. draai één verwachting om;
-5. verwijder zinnen en bijwoorden;
-6. lees het resultaat hardop;
-7. verwijder de grap als hij alleen met uitleg werkt.
-
-## Voorbeelden
-
-Fictieve voorbeelden, geen canonieke gameinhoud.
-
-- “De overheid beloofde minder regels. De nieuwe aanvraag daarvoor krijgt een eigen loket.”
-- “Het rapport over het rapport is net zo lang als het rapport.”
-- “De vergadering eindigt zodra iedereen akkoord gaat dat er nog een vergadering moet komen.”
-- “Nieuwe woningen wachten op netcapaciteit. Het netwerk wacht op nieuwe plannen.”
-- “CDA: meer gemeentelijke ruimte, mits het bouwtempo landelijk wordt gemeten.”
-
-## Bronnen voor schrijfkwaliteit
-
-- Stanford Encyclopedia of Philosophy, “Humor”: https://plato.stanford.edu/entries/humor/
-- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not* (1994).
-- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie (2000).
-- Gebruiker Centraal, Direct Duidelijk: https://www.gebruikercentraal.nl/themas/direct-duidelijk/
-- Microsoft Writing Style Guide, Top 10 tips: https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice
-
-### Inhoudelijke game-inspiratie
-
-- *Democracy 4*: gebruik één herkenbaar mediatrucje, politieke stunt of specifiek beleidsdetail als komische kern. Houd beleidsuitleg apart en begrijpelijk.
-- *Tropico 6*: laat satire uit een karakter, bestuurlijke rol of beloftenlogica komen. Gebruik niet overal dezelfde dictator- of verkiezingsstem.
+- Echte politieke onderwerpen en satirische procedures mogen worden gebruikt als inspiratie.
+- Concrete stand-uptechnieken zijn optioneel, maar mogen nooit zichtbaar worden gemaakt als de presentatie van de grap.
+- De hoofdbron voor kwaliteit is geloofwaardigheid binnen de fictieve wereld.
 
 Geraadpleegd op 27 december 2026.

@@ -1,4 +1,4 @@
-# Gefaseerde startup-roadmap
+﻿# Gefaseerde startup-roadmap
 
 **Status:** Voorgesteld; nadruk op risico's eerst, niet op featurevolume.
 
@@ -10,7 +10,7 @@ De hoofdvraag van de startupfase is:
 
 > Vinden spelers het overtuigend om standpunten in een partijprogramma te zetten, via verkiezingen zetels te winnen, een coalitie met 76+ zetels te vormen en pas daarna beleidsdilemma's uit te voeren?
 
-## Fase 1 — conceptvalidatie
+## Fase 1  -  conceptvalidatie
 
 Primaire doelgroep: strategie- en simulatiespelers. Secundaire doelgroep: niet politiek geïnteresseerde spelers die maatschappelijke complexiteit en onbedoelde beleidseffecten spelenderwijs kunnen ontdekken.
 
@@ -21,7 +21,7 @@ Producten:
 - doelgroepbeschrijving;
 - lijst van aannames;
 - risicoanalyse;
-- mondige “player promise”.
+- mondige â€œplayer promiseâ€.
 
 Criteria:
 
@@ -29,13 +29,13 @@ Criteria:
 - het concept krijgt meer dan beleefde belangstelling;
 - er is een inhoudelijke reden om een volgende test te spelen.
 
-## Fase 2 — papieren/prototypeklus
+## Fase 2  -  papieren/prototypeklus
 
 **Directe vervolgactie:** speel een eerste politieke cyclus met partijstandpunten, een verkiezingsuitslag, één coalitie met 76+ zetels, een regeerakkoord en pas daarna één beleidsdilemma. Maanden en uitgewerkte vertragingen worden niet gebruikt in dit experiment.
 
 Test één complete politieke cyclus met:
 
-- enkele standpunten, idealen en dogma’s;
+- enkele standpunten, idealen en dogma”s;
 - een zelf samengesteld partijprogramma;
 - vijf partijprofielen;
 - een verkiezingsuitslag met 150 zetels;
@@ -50,7 +50,7 @@ De waarden zijn tijdelijk en handmatig aan te passen.
 
 Doel: of de lus interessant en legitiem moeilijk is voordat code wordt gebouwd.
 
-## Fase 3 — regels-only browserprototype
+## Fase 3  -  regels-only browserprototype
 
 Bouw alleen:
 
@@ -76,7 +76,7 @@ Nog niet nodig:
 - meerdere moeilijkheidsgraden;
 - productiegrade auteurstools.
 
-## Fase 4 — verticale slice
+## Fase 4  -  verticale slice
 
 Een complete, korte representatieve scenariocyclus met samenhangende interface en feedback.
 
@@ -91,7 +91,7 @@ De slice moet aantoonbaar bevatten:
 - een eerste beleidsdilemma dat door het programma en akkoord wordt beïnvloed;
 - momenten om later maanden en vertragingen toe te voegen.
 
-## Fase 5 — productiewijziging
+## Fase 5  -  productiewijziging
 
 Voeg pas breadth toe na bewezen kernlus:
 
@@ -106,7 +106,7 @@ Voeg pas breadth toe na bewezen kernlus:
 
 Werk daarna de complete game-eindpunten uit, niet losstaande systemen.
 
-## Fase 6 — alpha, beta en launch
+## Fase 6  -  alpha, beta en launch
 
 - **Alpha:** alle V1-systemen bestaan en een volledige korte run is uitvoerbaar.
 - **Beta:** hoofdcontent is vast; externe spelers kunnen de hele game afronden; werk betreft defects, duidelijkheid, toegankelijkheid, balans en compatibiliteit.
@@ -149,3 +149,5 @@ Stop, vereenvoudig of pivot wanneer:
 - dilemma's als losse menu-items voelen;
 - spelers niet willen doorgaan;
 - extra code geen player-facing onzekerheid vermindert.
+
+

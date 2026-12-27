@@ -1,4 +1,4 @@
-# Sjabloon voor dilemma's en gebeurtenissen
+﻿# Sjabloon voor dilemma's en gebeurtenissen
 
 Gebruik dit sjabloon voor nieuwe narratieve events.
 
@@ -36,3 +36,4 @@ feedback:
 - Zijn maatschappelijke groepen meer dan stemblokken?
 - Is het effect reproduceerbaar en uitlegbaar?
 - Zijn er later vervolgreacties mogelijk?
+

@@ -1,4 +1,4 @@
-# Verhaal, setting en wereld
+﻿# Verhaal, setting en wereld
 
 **Status:** Voorgesteld.
 
@@ -42,11 +42,11 @@ Voorbeelden:
 
 ## Narratieve functies
 
-- **Dilemma** — zet twee of meer belangen of principes tegenover elkaar.
-- **Schandaal** — test geloofwaardigheid, verantwoordelijkheid en controle.
-- **Belofte** — legt later uitvoeringsdruk of reputatiekosten op.
-- **Kritiekmoment** — laat een maatschappelijke groep de intentie van een speler interpreteren.
-- **Kettinggevolg** — laat een eerdere keuze later een nieuw verhaalseffect veroorzaken.
+- **Dilemma**  -  zet twee of meer belangen of principes tegenover elkaar.
+- **Schandaal**  -  test geloofwaardigheid, verantwoordelijkheid en controle.
+- **Belofte**  -  legt later uitvoeringsdruk of reputatiekosten op.
+- **Kritiekmoment**  -  laat een maatschappelijke groep de intentie van een speler interpreteren.
+- **Kettinggevolg**  -  laat een eerdere keuze later een nieuw verhaalseffect veroorzaken.
 
 ## Historische inspiratie
 
@@ -69,3 +69,4 @@ Mogelijke fictieve varianten van politieke ervaringen:
 - media en publieke opinie;
 - relaties tussen groepen;
 - historische gebeurtenissen voorafgaand aan een speelcampagne.
+

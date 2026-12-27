@@ -1,10 +1,10 @@
-# Kernmechanieken
+﻿# Kernmechanieken
 
 **Status:** Voorgesteld, deels in onderzoek.
 
 ## Beleidsinstrumenten
 
-“Beleidsdraaiknop” is een metafoor voor een speelbare beleidsrichting, geen vastgestelde UI-vorm. De visualisatie kan een schuif, kaart, dialoog, document, personeninteractie, kaartlaag of andere representatie zijn.
+â€œBeleidsdraaiknopâ€ is een metafoor voor een speelbare beleidsrichting, geen vastgestelde UI-vorm. De visualisatie kan een schuif, kaart, dialoog, document, personeninteractie, kaartlaag of andere representatie zijn.
 
 Een beleidsinstrument vertegenwoordigt een richting die op een continue schaal of tussen een kleine set discrete standen kan staan.
 
@@ -23,7 +23,7 @@ Elke actie moet een definitie hebben:
 Voorbeeld:
 
 ```text
-Migratiebeleid: open → gesloten
+Migratiebeleid: open â†’ gesloten
 Verbanden: arbeidsmarkt, woningmarkt, economie, overheidsfinanciën,
 sociale spanning, stemgedrag, geopolitieke relaties
 ```
@@ -99,3 +99,4 @@ De mechanic mag pas worden toegevoegd als zinnen echt invloed hebben op de campa
 - Een keuze moet in minstens twee dimensies interessante spanning geven.
 - Sterke gevolgen moeten uitleg krijgen.
 - Onderliggende berekeningen moeten voorkomend geweld of determinisme vermijden.
+

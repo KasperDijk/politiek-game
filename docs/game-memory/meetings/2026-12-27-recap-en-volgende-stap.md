@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026: sessierecap
+﻿# Vergader-notities  -  27 december 2026: sessierecap
 
 ## Wat vandaag is gedaan
 
@@ -7,10 +7,10 @@
 3. Het kernontwerp is aangescherpt:
    - maandelijkse rondes;
    - één centrale crisis;
-   - geparkeerde gelijktijdige dilemma’s;
+   - geparkeerde gelijktijdige dilemma”s;
    - beleidsinstrumenten in plaats van een vastgezette UI-knop;
    - coalitieconcessies;
-   - partijstandpunten, visie, dogma’s en partijgewicht.
+   - partijstandpunten, visie, dogma”s en partijgewicht.
 4. De doelgroep is vastgelegd: primaire strategie- en simulatiespelers; secundair niet-politiek geïnteresseerden die maatschappelijke complexiteit willen ervaren.
 5. Een gefaseerde startup-roadmap is gemaakt:
    - conceptvalidatie;
@@ -24,13 +24,13 @@
    - sterke pasvorm;
    - minder goed maar mogelijk;
    - slecht met concrete uitvoeringsbelemmering.
-8. Een eerste partijprofielset is gemaakt voor SP, VVD, PvdA–GroenLinks, CDA en JA21.
+8. Een eerste partijprofielset is gemaakt voor SP, VVD, PvdAâ€“GroenLinks, CDA en JA21.
 9. Zeven thema-instrumenten zijn beschreven, met een eerste vier-instrumenten V1-suggestie.
 10. Twee contentcatalogussen zijn opgebouwd:
-    - echte politieke/geopolitieke dilemma’s;
+    - echte politieke/geopolitieke dilemma”s;
     - daaruit afgeleide persiflages.
-11. De 20 eerste persiflages zijn herschreven via een zelfstandige-punch-test en zijn gekoppeld aan 10 bron-dilemma’s.
-12. Een humor- en interfacecopywijzer is toegevoegd op basis van stand-upconstructie en specifieke, beperkte humorreferenties uit Democracy 4 en Tropico 6.
+11. De 20 eerste persiflages zijn herschreven als geloofwaardige fictieve gamecontent en zijn gekoppeld aan 10 bron-dilemma”s.
+12. Een schrijfwijzer voor humor is toegevoegd. Zij behandelt alleen natuurlijke taal, zelfredzaamheid, toon, constructie en afkeuring van onbegrijpelijke grappen.
 
 ## Planningstatus
 
@@ -44,11 +44,11 @@ Voorrang:
 4. verticale slice;
 5. pas daarna bredere content.
 
-De roadmap moet nu niet meer worden uitgebreid met extra systemen. De volgende stappen moeten risico’s van begrip en plezier verkleinen.
+De roadmap moet nu niet meer worden uitgebreid met extra systemen. De volgende stappen moeten risico”s van begrip en plezier verkleinen.
 
 ## Belangrijke latere keuze
 
-“Draaiknop” is definitief een metafoor. De visuele representatie wordt pas gekozen nadat de papieren lus laat zien welke informatie de speler echt nodig heeft.
+â€œDraaiknopâ€ is definitief een metafoor. De visuele representatie wordt pas gekozen nadat de papieren lus laat zien welke informatie de speler echt nodig heeft.
 
 ## Logische volgende stap
 
@@ -57,7 +57,7 @@ Bouw en speel een drie-maands papieren scenario met:
 - vier relevante beleidsinstrumenten;
 - vijf partijtypes;
 - één centrale crisis;
-- twee geparkeerde dilemma’s;
+- twee geparkeerde dilemma”s;
 - één coalitieconcessie;
 - directe en vertraagde gevolgen;
 - een verkiezings- of campagne-eindpunt.
@@ -83,3 +83,5 @@ Stop of vereenvoudig als:
 - er te veel instrumenten nodig zijn om het dilemma te begrijpen;
 - crises alleen als losse menu-items worden ervaren;
 - testspelers niet willen doorgaan naar maand vier.
+
+

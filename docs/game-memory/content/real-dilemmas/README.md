@@ -1,32 +1,32 @@
-# Echte politieke en geopolitieke dilemma's
+﻿# Echte politieke en geopolitieke dilemma's
 
 **Status:** Inhoudsrepertoire; nog geen spelcontent.
 
-Deze map bevat niet-serieuze of satirische casussen niet; hier worden alleen echte politieke, maatschappelijke of geopolitieke spanningen vastgelegd die later als bron voor een spelkeuze kunnen dienen.
+Deze map bevat geen persiflage of directe gamecopy; hier worden alleen echte politieke, maatschappelijke of geopolitieke spanningen vastgelegd die later als bron voor een spelkeuze kunnen dienen.
 
 ## Gebruik
 
 Ieder dilemma heeft een `used`-waarde:
 
 - `0` = nog niet gebruikt voor een in-game keuze of verhaalgebeurtenis;
-- `1` = al gebruikt in de game of in een goedgekeurd spelontwerp.
+- `1` = uit dit onderwerp is ten minste één geloofwaardig fictief persiflage-dilemma geschreven.
 
-Een bestaande casus mag alleen worden gemarkeerd op `1` als zij in een daadwerkelijk keuzemoment is vertaald en gekoppeld aan een persiflage-record.
+Een bestaande casus mag alleen worden gemarkeerd op `1` als er een geloofwaardig fictief persiflage-dilemma uit is geschreven en gekoppeld. De echte casus wordt zelf nooit als spelcontent getoond.
 
 ## Velden
 
 Gebruik `dilemmas.csv`:
 
-- `id` — stabiele unieke naam;
-- `period` — historische periode, huidig onderwerp of algemene situatie;
-- `domain` — binnenlands, buitenland, economie, etc.;
-- `title` — neutrale titel;
-- `dilemma` — tegenstrijdigheid in neutrale bewoording;
-- `stakeholders` — betrokken groepen;
-- `available_sources` — betrouwbare bronnen;
-- `game_potential` — hoe een spelkeuze eruit zou kunnen ontstaan;
-- `used` — `0` of `1`;
-- `persiflage_ids` — gerelateerde parodiebestanden.
+- `id`  -  stabiele unieke naam;
+- `period`  -  historische periode, huidig onderwerp of algemene situatie;
+- `domain`  -  binnenlands, buitenland, economie, etc.;
+- `title`  -  neutrale titel;
+- `dilemma`  -  tegenstrijdigheid in neutrale bewoording;
+- `stakeholders`  -  betrokken groepen;
+- `available_sources`  -  betrouwbare bronnen;
+- `game_potential`  -  hoe een spelkeuze eruit zou kunnen ontstaan;
+- `used`  -  `0` of `1`;
+- `persiflage_ids`  -  gerelateerde parodiebestanden.
 
 ## Redactionele regels
 
@@ -35,3 +35,4 @@ Gebruik `dilemmas.csv`:
 - Geen partijstandpunten als absolute waarheid voorstellen.
 - Voeg bronnen toe aan iedere historische of actuele aanspraak.
 - Een record bevat geen definitieve satirische tekst; dat komt in `../persiflage/`.
+
