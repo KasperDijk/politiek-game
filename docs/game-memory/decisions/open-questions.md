@@ -48,6 +48,8 @@
 - [ ] Hoeveel partijen worden in versie 1 ondersteund? Ten minste drie coalitiepartners naast minder relevante partijopties wordt onderzocht.
 - [ ] Welk minimaal en maximaal partijgewicht maakt samenwerking, blokkade of weigering interessant zonder binair te worden?
 - [ ] Welke concrete concessies worden aangeboden door een goede, pragmatische en onwelgevallige coalitiepartner?
+- [ ] Hoe ziet een volledig voorbeeld-coalitieakkoord eruit met standpunten, dogma's, concessies, uitzonderingen, uitvoeringsvoorwaarden en blokkades?
+- [ ] Welke positieve en negatieve partijstandpunten krijgt iedere voorbeeldpartner in de coalitiebouwer?
 - [ ] Zijn zeven instrumenten genoeg voor V1, of kunnen zorg, werk en veiligheid worden samengevoegd zodat de papieren lus vier echte hoofdinstrumenten heeft?
 - [ ] Moeten partijscores op instrumenten gefixeerd worden, of dynamisch per partijleider, verkiezingsprogramma en coalitie-akkoord?
 - [ ] Welke standpunten zijn te politiek specifiek om satirische fictieve namen te geven, en welke blijven herkenbaar als Nederlandse inspiratie?

@@ -66,6 +66,16 @@ Bij migrationsinstrumenten heeft `+2` een strengere instroom-/asielkoers; bij an
 - Sterkere veiligheids- en defensieaccenten.
 - Geschikte partner voor VVD en CDA, maar hoge concessiekost voor SP/PvdAâ€“GroenLinks op migratie en publieke rol.
 
+## Voorbeeldstandpunten, plus en min
+
+- **CDA:** +2 wonen, +1 zorg, -1 snelle klimaatmaatregelen.
+- **VVD:** +2 minder administratie, +1 belastingruimte, -2 publieke uitvoering, -1 klimaatmaatregelen.
+- **JA21:** +3 beperkt migratiebeleid, +1 minder publieke uitgaven, -3 publieke uitvoering, -2 woningprogramma.
+- **Eigen partijvoorbeeld:** “Sterke publieke basis” geeft -1 belastingruimte en -1 beperkt migratiebeleid naast positieve publieke en woningpunten.
+- **Eigen voorbeeldstandpunt:** “Beheers migratie aantoonbaar” geeft -1 publieke uitvoering en -1 woningruimte naast +3 migratiebeheer.
+
+Deze punten zijn voorbeelden voor de eerste interface; zij zijn nog geen definitieve partijbalans.
+
 ## Coalitieprofielen voor V1
 
 ### Goede pasvorm

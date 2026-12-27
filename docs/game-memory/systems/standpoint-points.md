@@ -25,9 +25,9 @@ Voorbeeldstandpunten:
 
 | Standpunt | Publiek | Wonen | Belastingsruimte | Migratie |
 |---|---:|---:|---:|---:|
-| Publieke basis | +2 | +1 | 0 | 0 |
+| Sterke publieke basis | +2 | +1 | -1 | -1 |
 | Bouwtempo | 0 | +3 | -1 | 0 |
-| Strenge asielgrens | 0 | 0 | 0 | +3 |
+| Beheers migratie aantoonbaar | -1 | -1 | 0 | +3 |
 | Geen extra belastingen | -2 | 0 | +3 | 0 |
 
 ## Later keuzeeffect

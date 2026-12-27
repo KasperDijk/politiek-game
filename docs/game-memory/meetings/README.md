@@ -33,4 +33,5 @@ Lees voor nieuwe ontwerpwerkzaamheden:
 - [`2026-12-27-nederlandse-politiekefasering.md`](2026-12-27-nederlandse-politiekefasering.md)
 - [`2026-12-27-interfacekeuze-status.md`](2026-12-27-interfacekeuze-status.md)
 - [`2026-12-27-partijpuntensysteem.md`](2026-12-27-partijpuntensysteem.md)
+- [`2026-12-27-coalitiebouwer-voorbeeld.md`](2026-12-27-coalitiebouwer-voorbeeld.md)
 - [`2026-12-27-koalysje-teksthelderheid.md`](2026-12-27-koalysje-teksthelderheid.md)
