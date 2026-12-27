@@ -1,4 +1,4 @@
-# Playtestprotocol
+﻿# Playtestprotocol
 
 **Status:** Voorgesteld.
 
@@ -60,3 +60,4 @@ Registreer:
 ## Beslisregel
 
 Gebruik een kleine kwalitatieve test om problemen te vinden. Gebruik pas grote aantallen of percentages om een statistische claim te ondersteunen.
+

@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026: Nederlandse politieke fasering
+﻿# Vergader-notities  -  27 december 2026: Nederlandse politieke fasering
 
 ## Gebruikerscorrectie
 
@@ -27,3 +27,5 @@ Correctie:
 ## Besluit
 
 Maandduur wordt gedegradeerd tot niet-essentiële toekomstige tijdsimulatie. De huidige demo moet een verkiezings-, coalitie- en regeerakkoordfase tonen zonder maandsfeer.
+
+

@@ -1,8 +1,8 @@
-# Aannames en risico's
+﻿# Aannames en risico's
 
 **Status:** Activeer vóór elke nieuwe fase.
 
-Beoordeel risico als `kans × gevolg` en categoriseer als:
+Beoordeel risico als `kans x gevolg` en categoriseer als:
 
 - **Leer-risico:** spelers begrijpen of ervaren iets anders dan verwacht.
 - **Speel-risico:** de lus is niet interessant of wordt onherroepelijk complex.
@@ -19,3 +19,4 @@ Beoordeel risico als `kans × gevolg` en categoriseer als:
 | R4 | Voldoende core-loop kan zonder uitgebreide kaar worden bewezen. | Technisch/scope | Medium | Hoog | Regels-only browserprototype | De hele maandlus werkt zonder kaart of grote partij/country lists. |
 | R5 | Satire volgt uit systeemgevolgen. | Leer/content | Medium | Hoog | Scenario met systeemlogica en kort narratief | Spelers herkennen hoe de absurde situatie ontstond. |
 | R6 | Niet politiek geïnteresseerde spelers begrijpen en waarderen de complexe beleidsketen. | Leer/toegankelijkheid | Hoog | Hoog | Kort concepttest en drie-maands regelpaperlus | Een speler zonder voorkennis kan oorzaak, afruil en volgende stap zelfstandig uitleggen. |
+

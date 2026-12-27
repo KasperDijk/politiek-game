@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026: dilemma-catalogus
+﻿# Vergader-notities  -  27 december 2026: dilemma-catalogus
 
 ## Besluit
 
@@ -6,8 +6,8 @@ Voor alle keuzemogelijkheden wordt na de echte politieke of geopolitieke bron ee
 
 Er worden twee gescheiden geheugendirectories aangelegd:
 
-- `content/real-dilemmas/` — echte dilemma's, neutrale formulering, bronnen en de status `used 0/1`;
-- `content/persiflage/` — satirische keuzes gekoppeld aan een bronrecord en een mechanisch effect.
+- `content/real-dilemmas/`  -  echte dilemma's, neutrale formulering, bronnen en de status `used 0/1`;
+- `content/persiflage/`  -  satirische keuzes gekoppeld aan een bronrecord en een mechanisch effect.
 
 ## Statusregels
 
@@ -26,3 +26,4 @@ CSV wordt gebruikt, zodat records eenvoudig door latere tooling kunnen worden ge
 - Voeg publicatiespecificaties en betrouwbaarheidsnotities toe aan echte dilemma's.
 - Koppel ieder nieuw dilemma aan minstens twee mogelijke keuzemogelijkheden met drie kwaliteitsniveaus.
 - Gebruik persiflage altijd als uitwerking van het systeem, niet als onafhankelijke grap.
+

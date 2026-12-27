@@ -1,4 +1,4 @@
-# Visie en kernconcept
+﻿# Visie en kernconcept - Koalysje
 
 **Status:** In onderzoek; kernprincipes grotendeels voorgesteld.
 
@@ -53,9 +53,11 @@ De game bepaalt later de precieze overwinningsvoorwaarde. Mogelijke doelen zijn:
 
 ## Termen
 
-- **Indicator** — meetbare toestand van land, groep, partij of relatie.
-- **Beleidsinstrument** — beleidsrichting met continue of discrete uitkomsten; de UI-vorm is nog open en hoeft geen knop te zijn.
-- **Ideaal** — brede politieke identiteit die gameplayvoordelen geeft.
-- **Dogma** — concreet principe waaraan de speler zich verbindt.
-- **Gevolg** — directe of vertraagde wijziging in indicatoren, relaties of gebeurtenissen.
-- **Geloofwaardigheid** — de waargenomen consistentie van principes en handelen.
+- **Indicator**  -  meetbare toestand van land, groep, partij of relatie.
+- **Beleidsinstrument**  -  beleidsrichting met continue of discrete uitkomsten; de UI-vorm is nog open en hoeft geen knop te zijn.
+- **Ideaal**  -  brede politieke identiteit die gameplayvoordelen geeft.
+- **Dogma**  -  concreet principe waaraan de speler zich verbindt.
+- **Gevolg**  -  directe of vertraagde wijziging in indicatoren, relaties of gebeurtenissen.
+- **Geloofwaardigheid**  -  de waargenomen consistentie van principes en handelen.
+
+

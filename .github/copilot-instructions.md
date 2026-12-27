@@ -1,4 +1,4 @@
-# Copilot-instructies voor politiek-game
+﻿# Copilot-instructies voor politiek-game
 
 Dit repository bevat het geheugen en de implementatie van een satirische politieke browsergame.
 
@@ -63,3 +63,4 @@ Voor nieuwe spelmechanieken of grote gameplaywijzigingen:
 ## Definitie van gereed
 
 Een taak is gereed wanneer het design-document, beslislog, implementatie en relevante tests onderling overeenstemmen.
+

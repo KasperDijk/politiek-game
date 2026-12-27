@@ -1,4 +1,4 @@
-# Conceptbrief-sjabloon
+﻿# Conceptbrief-sjabloon
 
 **Status:** Template.
 
@@ -28,7 +28,7 @@ Voor [doelgroep] is dit een [genre] waarin [kernbeslissing] voelt als [beoogde e
 ## Verwachte kernlus
 
 ```text
-bekijk → prioriteer → kies/onderhandel → verwerk → begrijp → plan de volgende ronde
+bekijk â†’ prioriteer â†’ kies/onderhandel â†’ verwerk â†’ begrijp â†’ plan de volgende ronde
 ```
 
 ## Eerste speelbare set
@@ -55,3 +55,4 @@ bekijk → prioriteer → kies/onderhandel → verwerk → begrijp → plan de v
 | Aanname | Hoe te testen | Signaal voor doorgaan | Signaal voor vereenvoudigen/pivot |
 |---|---|---|---|
 | | | | |
+

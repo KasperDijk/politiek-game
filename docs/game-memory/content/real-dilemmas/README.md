@@ -1,4 +1,4 @@
-# Echte politieke en geopolitieke dilemma's
+﻿# Echte politieke en geopolitieke dilemma's
 
 **Status:** Inhoudsrepertoire; nog geen spelcontent.
 
@@ -17,16 +17,16 @@ Een bestaande casus mag alleen worden gemarkeerd op `1` als zij in een daadwerke
 
 Gebruik `dilemmas.csv`:
 
-- `id` — stabiele unieke naam;
-- `period` — historische periode, huidig onderwerp of algemene situatie;
-- `domain` — binnenlands, buitenland, economie, etc.;
-- `title` — neutrale titel;
-- `dilemma` — tegenstrijdigheid in neutrale bewoording;
-- `stakeholders` — betrokken groepen;
-- `available_sources` — betrouwbare bronnen;
-- `game_potential` — hoe een spelkeuze eruit zou kunnen ontstaan;
-- `used` — `0` of `1`;
-- `persiflage_ids` — gerelateerde parodiebestanden.
+- `id`  -  stabiele unieke naam;
+- `period`  -  historische periode, huidig onderwerp of algemene situatie;
+- `domain`  -  binnenlands, buitenland, economie, etc.;
+- `title`  -  neutrale titel;
+- `dilemma`  -  tegenstrijdigheid in neutrale bewoording;
+- `stakeholders`  -  betrokken groepen;
+- `available_sources`  -  betrouwbare bronnen;
+- `game_potential`  -  hoe een spelkeuze eruit zou kunnen ontstaan;
+- `used`  -  `0` of `1`;
+- `persiflage_ids`  -  gerelateerde parodiebestanden.
 
 ## Redactionele regels
 
@@ -35,3 +35,4 @@ Gebruik `dilemmas.csv`:
 - Geen partijstandpunten als absolute waarheid voorstellen.
 - Voeg bronnen toe aan iedere historische of actuele aanspraak.
 - Een record bevat geen definitieve satirische tekst; dat komt in `../persiflage/`.
+

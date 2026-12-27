@@ -1,4 +1,4 @@
-# Cardgame prototype v0.1
+﻿# Koalysje prototype v0.1
 
 **Status:** Experimentele demo-mockups, niet als finale game-UI beschouwen.
 
@@ -74,3 +74,6 @@ Open `index.html` in een browser.
 - `mockups/02-beleidskaarten.html` - verkiezing en zetelresultaat;
 - `mockups/03-coalitiekamer.html` - coalitie en regeerakkoord;
 - `mockups/04-maandresultaat.html` - eerste beleidsdilemma na de coalitie.
+
+
+

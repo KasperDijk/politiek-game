@@ -1,4 +1,4 @@
-# Vergelijkbare games en mechanische referenties
+﻿# Vergelijkbare games en mechanische referenties
 
 **Status:** Onderzoeksdocument; geen interne balansdata van externe ontwikkelaars gekopieerd.
 
@@ -11,7 +11,7 @@
 | The Political Process | Simuleert ketens van beleid naar maatschappelijke, electorale en financiële gevolgen. | Presenteer belangrijke oorzaak-gevolgketens als korte, navigeerbare ketens. | Niet elke keten is noodzakelijk voor de kernlus. |
 | Tropico 6 | Bestuur op een kaart, verkiezingen, beloften, facties en satirische presentatie. | Maak politiek zichtbaar in wereld, regio en prestatie van de overheid. | Geografie en bouw kunnen de centrale politieke afruil overschaduwen. |
 | Frostpunk 2 | Facties, wetten, ideologieën en onderhandeling rond bestaande behoeften. | Facties kunnen ideologie, geluid en machtsvorming samenbrengen. | Teveel facties kunnen cognitieve belasting domineren. |
-| Reigns | Compacte twee-kiezedilemma’s met vier maatschappelijke machtsmeters en terugkerende gevolgen. | Gebruik korte dilemma's, directe feedback en eventterugkeer. | Willekeurige gevolgen voelen snel als roulette. |
+| Reigns | Compacte twee-kiezedilemma”s met vier maatschappelijke machtsmeters en terugkerende gevolgen. | Gebruik korte dilemma's, directe feedback en eventterugkeer. | Willekeurige gevolgen voelen snel als roulette. |
 | Papers, Please | Veranderende regels, deadlines en persoonlijke gevolgen. | Laat druk ontstaan uit beperkte tijd, tegenstrijdige regels en uitvoering. | Het uitvoerende ambtenaarperspectief is niet hetzelfde als regeringsmacht. |
 | Frostpunk | Wetten, hoop, onvrede en onomkeerbare maatschappelijke kantelpunten. | Crisiskeuzes kunnen blijvende politieke sporen nalaten. | Continue noodsituatie kan langetermijnbeleid overschaduwen. |
 | Crusader Kings III | Karakterrelaties, facties, loyaliteit en machtsverhouding. | Gebruik actoren met belangen en geheugen; maak partners niet alleen meetbare scores. | Middeleeuwse machtsstructuren hoeven niet direct te worden vertaald naar moderne partijen. |
@@ -49,7 +49,7 @@ Niet overnemen:
 
 - grote onbevattende indicatorgraaf;
 - honderden menus zonder zichtbare prioriteit;
-- een “gotcha” waarbij de speler de echte regel niet kon kennen;
+- een â€œgotchaâ€ waarbij de speler de echte regel niet kon kennen;
 - geografische bouw of militair management als hoofdspel;
 - willekeurige meters die een keuze alleen via een verborgen straf laten verdwijnen.
 
@@ -147,3 +147,5 @@ V1 bevat:
 - korte, uitlegbare feedback.
 
 V1 dient geen totale maatschappelijke of economische realiteit te modelleren. Het doel is een reproduceerbare, satirische afruil waar de speler oorzaak en gevolg begrijpt.
+
+

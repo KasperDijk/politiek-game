@@ -1,6 +1,6 @@
-# politiek-game
+# Koalysje
 
-Satirische politieke browsergame in een fictieve Nederlandse setting.
+Een satirische politieke browsergame in een fictieve Nederlandse setting. De speler vormt een partij, maakt een partijprogramma, probeert zetels te winnen, zoekt een meerderheid en voert daarna de gemaakte afspraken uit.
 
 ## Gamegeheugen
 

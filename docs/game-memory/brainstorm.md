@@ -1,4 +1,4 @@
-Gameconcept: Politieke Dilemma's
+﻿Gameconcept: Koalysje
 Geconsolideerde aantekeningen en uitgangspunten
 
 Versie: 0.1
@@ -205,15 +205,15 @@ Bijvoorbeeld:
 
 Migratiebeleid
 
-Open grenzen ◀━━━━●━━━━▶ Gesloten grenzen
+Open grenzen â—€â”â”â”â”â—â”â”â”â”â–¶ Gesloten grenzen
 
 Belastingen
 
-Lage belastingen ◀━━━━●━━━━▶ Hoge belastingen
+Lage belastingen â—€â”â”â”â”â—â”â”â”â”â–¶ Hoge belastingen
 
 Klimaatbeleid
 
-Economische vrijheid ◀━━━━●━━━━▶ Strenge milieuregels
+Economische vrijheid â—€â”â”â”â”â—â”â”â”â”â–¶ Strenge milieuregels
 
 De stand van een draaiknop heeft gevolgen voor meerdere onderdelen van de simulatie.
 
@@ -748,3 +748,4 @@ De game moet daarbij ruimte bieden voor zowel oprechte idealen als opportunistis
 En uiteindelijk moeten de gevolgen van politieke beslissingen minstens zo interessant zijn als de beslissingen zelf.
 
 Status van deze samenvatting: Geconsolideerde conceptaantekeningen, nog geen definitief Game Design Document. De eerder onjuist vastgelegde beperking tot twaalf echte Nederlandse provincies is expliciet gecorrigeerd.
+

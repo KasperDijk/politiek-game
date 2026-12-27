@@ -1,4 +1,4 @@
-# Kernlus en politieke cyclus
+﻿# Kernlus en politieke cyclus
 
 **Status:** Vastgesteld voor eerste ontwerprichting; exacte tijdsduur, maanduitvoering en UI zijn later open.
 
@@ -6,7 +6,7 @@
 
 De speler doorloopt:
 
-`standpunt → partijprogramma → verkiezing → zetels → coalitie → regeerakkoord → beleidsdilemma → volgend besluit`
+`standpunt â†’ partijprogramma â†’ verkiezing â†’ zetels â†’ coalitie â†’ regeerakkoord â†’ beleidsdilemma â†’ volgend besluit`
 
 De kerntwijfel is: welke partijidentiteit bouw ik op, hoeveel macht verkrijg ik, welke concessies neem ik aan en kan ik daarna mijn beleid uitvoeren?
 
@@ -102,3 +102,4 @@ Een cyclus is goed ontworpen wanneer een speler zonder formulekennis kan beantwo
 - Welke concessies deed ik voor een coalitie?
 - Welk beleid kon ik na het regeerakkoord nog uitvoeren?
 - Waarom ontstond een volgend dilemma vanuit mijn eerdere keuze?
+

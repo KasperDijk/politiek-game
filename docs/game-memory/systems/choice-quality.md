@@ -1,4 +1,4 @@
-# Kwaliteit van politieke keuzes
+﻿# Kwaliteit van politieke keuzes
 
 **Status:** Voorgesteld voor de verticale slice.
 
@@ -6,9 +6,9 @@
 
 Elke relevante beleids- of coalitie-optie kan minstens een van drie kwaliteiten hebben:
 
-1. **Sterke pasvorm** — het past goed bij idealen, identiteit, coalitie en uitvoerbaar beleid.
-2. **Minder goede maar mogelijke keuze** — het helpt een direct doel of behoud van macht, maar kost partijgewicht, geloofwaardigheid, geld of latere vrijheid.
-3. **Slechte keuze** — het maakt het eigen beleid systemisch moeilijker of blokkeert latere kernkeuzes.
+1. **Sterke pasvorm**  -  het past goed bij idealen, identiteit, coalitie en uitvoerbaar beleid.
+2. **Minder goede maar mogelijke keuze**  -  het helpt een direct doel of behoud van macht, maar kost partijgewicht, geloofwaardigheid, geld of latere vrijheid.
+3. **Slechte keuze**  -  het maakt het eigen beleid systemisch moeilijker of blokkeert latere kernkeuzes.
 
 Deze classificaties zijn niet universeel goed/slecht. Ze hangen af van doel, partijidentiteit en coalitiecontext.
 
@@ -22,7 +22,7 @@ Kenmerken:
 - geeft geen onlogische universele bonus;
 - biedt meer dan een numerieke optimalisatie.
 
-Een sterke keuze hoeft niet “populairst” te zijn.
+Een sterke keuze hoeft niet â€œpopulairstâ€ te zijn.
 
 ## Minder passende keuze
 
@@ -115,3 +115,5 @@ Voorbeelden:
 - kernbelofte opgeven + directe geloofwaardigheidsschade;
 - coalitieconcessie + partnersteun maar latere partijgewichtskost;
 - crisisbeleid met rampenrisico + toekomstig begrotingsgat.
+
+

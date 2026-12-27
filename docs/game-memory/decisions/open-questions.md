@@ -1,4 +1,4 @@
-# Open ontwerpvragen
+﻿# Open ontwerpvragen
 
 ## Must decide before implementation
 
@@ -23,7 +23,7 @@
 - [ ] Wat zijn de absolute kernindicatoren voor een eerste speelbare simulatie?
 - [ ] Welke minimumset beleidsinstrumenten maakt het kernspel interessant? Hoe kunnen die anders dan als knoppen worden gevisualiseerd?
 - [ ] Welk klein set indicatoren bewijst dat een keuze betekenisvol is zonder de financiële, maatschappelijke en electorale dimensie te veel te vervagen?
-- [ ] Welke vaste vertragingen—direct, één, twee of vier maanden—zijn het meest leerbaar in V1?
+- [ ] Welke vaste vertragingen - direct, één, twee of vier maanden - zijn het meest leerbaar in V1?
 - [ ] Welke beginwaarden voorkomen dominante ideologische of begrotingsstrategieën?
 - [ ] Hoeveel partijen en maatschappelijke groepen zijn nodig voor een geloofwaardig maar beheersbaar coalitiescenario?
 - [ ] Hoe worden vertraagde gevolgen gemodelleerd?
@@ -70,3 +70,5 @@ Gebruik voor elk twijfelpunt het kleinste testbare experiment:
 2. Speel drie scenario's met tegengestelde standen.
 3. Laat zien of een speler oorzaken begrijpt zonder uitleg over formules.
 4. Voeg pas een tweede kettinglaag toe als versie één begrijpelijk is.
+
+

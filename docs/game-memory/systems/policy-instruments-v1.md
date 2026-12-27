@@ -1,8 +1,8 @@
-# Beleidsinstrumenten V1
+﻿# Beleidsinstrumenten V1
 
 **Status:** Voorgesteld voor de papieren lus en eerste prototype.
 
-Doel: met een kleine set instrumenten herkenbare keuzes van SP, VVD, PvdA–GroenLinks, CDA en JA21 zichtbaar maken, zonder partijprogramma's als lange checklist na te bootsen.
+Doel: met een kleine set instrumenten herkenbare keuzes van SP, VVD, PvdAâ€“GroenLinks, CDA en JA21 zichtbaar maken, zonder partijprogramma's als lange checklist na te bootsen.
 
 ## Basisprincipe
 
@@ -16,7 +16,7 @@ Een instrument heeft vijf zichtbare standen:
 
 De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle partijen op één generieke links/rechts-as staan.
 
-## Instrument 1 — Publieke economie en belastingmix
+## Instrument 1  -  Publieke economie en belastingmix
 
 ### Gemeenschappelijke setting
 
@@ -34,12 +34,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `+2`
-- PvdA–GroenLinks: `+2`
+- PvdAâ€“GroenLinks: `+2`
 - CDA: `0`
 - VVD: `-1`
 - JA21: `-2`
 
-## Instrument 2 — Wonen en bouwen
+## Instrument 2  -  Wonen en bouwen
 
 ### Gemeenschappelijke setting
 
@@ -57,12 +57,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `+2`
-- PvdA–GroenLinks: `+2`
+- PvdAâ€“GroenLinks: `+2`
 - CDA: `+1`
 - VVD: `0`
 - JA21: `-1`
 
-## Instrument 3 — Klimaat, natuur en landbouw
+## Instrument 3  -  Klimaat, natuur en landbouw
 
 ### Gemeenschappelijke setting
 
@@ -80,12 +80,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `+1`
-- PvdA–GroenLinks: `+2`
+- PvdAâ€“GroenLinks: `+2`
 - CDA: `+1`
 - VVD: `0`
 - JA21: `-1`
 
-## Instrument 4 — Migratie en asiel
+## Instrument 4  -  Migratie en asiel
 
 ### Gemeenschappelijke setting
 
@@ -103,12 +103,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `0`
-- PvdA–GroenLinks: `0`
+- PvdAâ€“GroenLinks: `0`
 - CDA: `+1`
 - VVD: `+1`
 - JA21: `+2`
 
-## Instrument 5 — Werk, sociale zekerheid en inkomens
+## Instrument 5  -  Werk, sociale zekerheid en inkomens
 
 ### Gemeenschappelijke setting
 
@@ -126,12 +126,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `+2`
-- PvdA–GroenLinks: `+2`
+- PvdAâ€“GroenLinks: `+2`
 - CDA: `0`
 - VVD: `-1`
 - JA21: `-1`
 
-## Instrument 6 — Zorg en publieke dienstverlening
+## Instrument 6  -  Zorg en publieke dienstverlening
 
 ### Gemeenschappelijke setting
 
@@ -149,12 +149,12 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `+2`
-- PvdA–GroenLinks: `+1`
+- PvdAâ€“GroenLinks: `+1`
 - CDA: `+1`
 - VVD: `0`
 - JA21: `-1`
 
-## Instrument 7 — Veiligheid, bestuur en defensie
+## Instrument 7  -  Veiligheid, bestuur en defensie
 
 ### Gemeenschappelijke setting
 
@@ -172,7 +172,7 @@ De betekenis van een positie wordt per instrument benoemd. Dit voorkomt dat alle
 ### Partijvoorkeur
 
 - SP: `0`
-- PvdA–GroenLinks: `0`
+- PvdAâ€“GroenLinks: `0`
 - CDA: `+1`
 - VVD: `+1`
 - JA21: `+1`
@@ -204,3 +204,5 @@ Koppel iedere instrumentpositie aan de partijscores uit `world/party-profiles-v1
 - `3` of `4` afstand: slechte keuze of toekomstige uitvoeringsconcessie.
 
 De exacte puntconversie blijft open en moet via de papieren lus worden getest.
+
+

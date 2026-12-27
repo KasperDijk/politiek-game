@@ -1,4 +1,4 @@
----
+﻿---
 applyTo: "**/*.{js,jsx,ts,tsx,html,css,json,cs,py,go,rs,vue,svelte,mdx}"
 ---
 
@@ -13,3 +13,4 @@ applyTo: "**/*.{js,jsx,ts,tsx,html,css,json,cs,py,go,rs,vue,svelte,mdx}"
 - Gebruik Nederlandse taal voor gebruikersgerichte tekst tenzij technisch of projectgebonden andere taal gekozen is.
 - Ondersteun interfacefeedback: waarom veranderde een indicator, welke keuze veroorzaakte dat, en wanneer volgt het effect?
 - Begin Normal Mode eenvoudig; verberg complexiteit achter progressieve onthulling.
+

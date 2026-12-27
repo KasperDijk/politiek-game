@@ -1,4 +1,4 @@
-# Vergader-notities — 27 december 2026: humor en interfacecopy
+﻿# Vergader-notities  -  27 december 2026: humor en interfacecopy
 
 ## Besluit
 
@@ -42,3 +42,5 @@ Het onderzoek gebruikt publieke screenshots, storepagina's, reviews en schrijfbr
 - Iedere nieuwe keuze eerst mechanisch formaliseren en daarna persiflages genereren.
 - Lekker evalueer tekst die niet op zichzelf werkt.
 - Voeg reviewstatus toe wanneer humor in een persiflagerecord is goedgekeurd.
+
+
