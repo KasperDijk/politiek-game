@@ -7,7 +7,7 @@ Voor alle keuzemogelijkheden wordt na de echte politieke of geopolitieke bron ee
 Er worden twee gescheiden geheugendirectories aangelegd:
 
 - `content/real-dilemmas/`  -  echte dilemma's, neutrale formulering, bronnen en de status `used 0/1`;
-- `content/persiflage/`  -  satirische keuzes gekoppeld aan een bronrecord en een mechanisch effect.
+- `content/persiflage/` - fictieve politieke probleemdossiers gekoppeld aan een echte inspiratiebron.
 
 ## Statusregels
 
@@ -25,5 +25,5 @@ CSV wordt gebruikt, zodat records eenvoudig door latere tooling kunnen worden ge
 - Verwijder ongecontroleerde satire uit de eerste CSV, zodra bronnen worden gecorrigeerd.
 - Voeg publicatiespecificaties en betrouwbaarheidsnotities toe aan echte dilemma's.
 - Koppel ieder nieuw dilemma aan minstens twee mogelijke keuzemogelijkheden met drie kwaliteitsniveaus.
-- Gebruik persiflage altijd als uitwerking van het systeem, niet als onafhankelijke grap.
+- Gebruik persiflage als een geloofwaardig fictief probleem. Latere gevolgen en krantenreacties horen in een apart nieuwssysteem.
 

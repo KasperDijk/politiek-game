@@ -1,12 +1,16 @@
-﻿# Schrijfwijzer voor persiflage-dilemma's
+﻿# Schrijfwijzer voor fictieve persiflage-dilemma's
 
-**Status:** Vastgesteld voor het schrijven van gamecontent
+**Status:** Vastgesteld voor het schrijven van probleemcontent
 
 ## Doel
 
-Schrijf fictieve politieke dilemma's die in de game als werkelijkheid worden gepresenteerd.
+Schrijf het fictieve politieke probleem dat de speler moet oplossen of afwegen.
 
-De speler ziet geen bronverwijzing, geen duiding van “dit komt uit het echte leven” en geen uitleg dat een tekst satire is. De satirische tekst kan wel humor bevatten, maar moet zodanig geloofwaardig zijn dat een speler hem kan behandelen als een werkelijk vraagstuk binnen de fictieve staat.
+De echte dilemma's zijn alleen een inspiratiebron. De speler krijgt niet het echte onderwerp, maar een volledig fictief probleem binnen de spelwereld. Dat probleem is het startpunt van een besluit. Het is de kwestie zelf, niet de latere mediabeschrijving van de gevolgen.
+
+Persiflages moeten politiek geloofwaardig genoeg zijn om een dilemma te vormen, maar mogen satirisch, hyperbolisch of bureaucratisch overkomen. Humor hoort in de problematiek, partijen, belangen of uitvoeringsregels — niet als losse grap in een latere krantentekst.
+
+De speler ziet geen bronverwijzing, geen duiding van “dit komt uit het echte leven” en geen uitleg dat een tekst satire is.
 
 ## Twee lagen
 
@@ -23,15 +27,17 @@ De map `real-dilemmas` bevat echte of erkende maatschappelijke tegenstellingen. 
 
 De map `persiflage` bevat speelbare fictieve dilemma's.
 
-Een persiflage:
+Een persiflage-dilemma:
 
 - heeft een geloofwaardige fictieve titel;
-- bevat een duidelijke politieke situatie;
-- laat een echte afruil zien;
-- biedt minimaal twee keuzes;
-- heeft begrijpelijke directe en latere gevolgen;
-- mag subtiele of bureaucratische humor bevatten;
-- mag nooit herkenbaar als losse grap in een werkelijkheid worden geplaatst.
+- beschrijft een politiek probleem dat nog opgelost moet worden;
+- toont welke partijen, groepen of actoren erbij betrokken zijn;
+- laat een duidelijke afruil zien;
+- biedt minimaal twee mogelijke oplossingsrichtingen;
+- mag subtiele of expliciete humor bevatten binnen de problematiek;
+- beschrijft geen nieuwsbericht over reeds bekende gevolgen;
+- beschrijft geen uiteindelijke balans-, kranten- of verkiezingsuitslag;
+- mag nooit als losse grap aan de speler worden gepresenteerd.
 
 De speler hoort in deze content niet te weten dat een standpunt afkomstig is uit een echt politiek onderwerp.
 
@@ -70,14 +76,16 @@ Ongewenste tonen:
 
 ## Geschikte structuur
 
-Schrijf elk dilemma als natuurlijke gamecopy:
+Schrijf elk dilemma als een presentabel probleem:
 
-1. **Naam:** concrete fictieve situatie.
-2. **Inleiding:** wat is er gebeurd en waarom is een besluit nodig?
-3. **Achtergrond:** welk bestaande systeem, beleid of akkoord levert de spanning op?
-4. **Keuze:** wat kan de speler concreet beslissen?
-5. **Effect:** welk voordeel ontstaat en welke prijs volgt?
-6. **Volgend dossier:** waarom kan dit later terugkomen?
+1. **Titel:** de fictieve politieke kwestie in herkenbare taal.
+2. **Probleembeschrijving:** wat is momenteel mis, vastgelopen of in strijd?
+3. **Betrokken partijen:** wie heeft bezwaar, voordeel of uitvoeringsmacht?
+4. **Politieke afruil:** welke doelen staan tegenover elkaar?
+5. **Keuzecontext:** welke algemene richtingen of concrete acties heeft de speler?
+6. **Vaste uitgangspositie:** waarom is dit al geen neutrale routinebeslissing meer?
+
+Latere gevolgen, mediareacties en uitslagen horen niet in het dilemmaschrift te staan. Die worden in een latere fase als gevolg van de keuze gegenereerd.
 
 ## Voorbeeld in goede stijl
 
@@ -111,7 +119,7 @@ De speler hoeft niet te horen:
 - dat een humorregel achter de woorden zit;
 - dat het doel is om het dilemma minder serieus te maken.
 
-Alleen de tekst en gevolgen tellen.
+Alleen het problematische, de betrokken belangen en de beschikbare keuzes tellen. De latere gevolgen worden in een apart nieuwssysteem weergegeven.
 
 ## Wat een speler wel moet merken
 
@@ -126,7 +134,7 @@ De speler moet wel kunnen begrijpen:
 
 ## Persiflage en realisme
 
-Een persiflage kan iets beklemtonen dat het echte onderwerp herkenbaar maakt, maar het mag niet:
+Een persiflage-dilemma kan iets beklemtonen dat het echte onderwerp herkenbaar maakt, maar het mag niet:
 
 - een bestaande echte partij als fictieve partner impliceren;
 - een feitelijke beschuldiging presenteren als waar;
@@ -146,13 +154,14 @@ Een persiflage kan iets beklemtonen dat het echte onderwerp herkenbaar maakt, ma
 
 ## Afkeurcriteria
 
-Herschrijf of verwijder de persiflage als:
+Herschrijf of verwijder het persiflage-dilemma als:
 
-- de grap los staat van het dilemma;
+- het probleem niet duidelijk is;
+- de grap los staat van de politieke problematiek;
 - de tekst alleen grappig wordt door rare woorden;
 - de keuze te willekeurig is;
-- het effect niet logisch volgt uit het beleid;
-- de speler de echte politieke afruil niet meer ziet;
+- het probleem al als gevolg of nieuwsbericht wordt gepresenteerd;
+- de speler de politieke afruil niet meer ziet;
 - het officiële verhaal als onprofessioneel, kinderachtig of niet geloofwaardig klinkt;
 - er een voetnoot of latere uitleg nodig is om de situatie te begrijpen.
 
