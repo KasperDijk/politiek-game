@@ -27,3 +27,4 @@ Lees voor nieuwe ontwerpwerkzaamheden:
 - [`2026-12-27-persiflages-nieuweversie.md`](2026-12-27-persiflages-nieuweversie.md)
 - [`2026-12-27-humor-en-interfacecopy.md`](2026-12-27-humor-en-interfacecopy.md)
 - [`2026-12-27-recap-en-volgende-stap.md`](2026-12-27-recap-en-volgende-stap.md)
+- [`2026-12-27-cardgame-v01-mockups.md`](2026-12-27-cardgame-v01-mockups.md)

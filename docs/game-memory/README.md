@@ -16,7 +16,8 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`content/persiflage/README.md`](content/persiflage/README.md) — persiflages en satirische spelkeuzes. De eerste catalogus bevat 20 records, elk gekoppeld aan een bron-dilemma.
 - [`meetings/README.md`](meetings/README.md) — vergader-notities, alternatieven en eigen redenering.
 - [`meetings/2026-12-27-brainstorm-en-structuur.md`](meetings/2026-12-27-brainstorm-en-structuur.md) — eerste uitgebreide ontwerpoverleg.
-- [`meetings/2026-12-27-recap-en-volgende-stap.md`](meetings/2026-12-27-recap-en-volgende-stap.md) — huidige sessierecap en eerste vervolgstap.
+- [`meetings/2026-12-27-recap-en-volgende-stap.md`](meetings/2026-12-27-recap-en-volgende-stap.md)
+- [`meetings/2026-12-27-cardgame-v01-mockups.md`](meetings/2026-12-27-cardgame-v01-mockups.md) — huidige sessierecap en eerste vervolgstap.
 - [`meetings/2026-12-27-partijprofielen-en-instrumenten.md`](meetings/2026-12-27-partijprofielen-en-instrumenten.md) — SP, VVD, PvdA–GroenLinks, CDA en JA21.
 - [`meetings/2026-12-27-dilemmacatalogus.md`](meetings/2026-12-27-dilemmacatalogus.md) — bron-dilemma's en persiflages.
 - [`meetings/2026-12-27-persiflages-nieuweversie.md`](meetings/2026-12-27-persiflages-nieuweversie.md) — herschreven humorcatalogus.
@@ -34,6 +35,10 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`decisions/open-questions.md`](decisions/open-questions.md) — onbeantwoorde ontwerpvragen en beslisexperimenten.
 
 ## Huidige ontwerpfase
+
+Een eerste interactieve cardgame-demo staat in [`docs/prototypes/v0.1/`](../../prototypes/v0.1/). Dit prototype maakt drie maanden, één crisis, beleidskaarten, partijconcessies en directe/vertraagde feedback testbaar zonder browsergame-engine.
+
+
 
 De eerstvolgende stap is een drie-maands papieren scenario met vier beleidsinstrumenten, vijf partijtypes, één centrale crisis, twee geparkeerde dilemma’s, één coalitieconcessie en directe én vertraagde gevolgen. Nog niet bouwen zonder deze kernlus te playtesten.
 
