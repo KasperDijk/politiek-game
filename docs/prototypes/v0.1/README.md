@@ -24,7 +24,7 @@ v0.1 test de eerste vier politieke fasen voordat maanden of een complete economi
 2. een partijprogramma samenstellen;
 3. verkiezingen simuleren en zetels verdelen;
 4. een coalitie met 76 zetels en een regeerakkoord bouwen;
-5. daarna een eerste beleidsdilemma tonen.
+5. Daarna een eerste beleidsdilemma tonen en dat in fase 5 omzetten naar een nieuwsbericht.
 
 Het prototype gebruikt tijdelijke waarden en geen volledige Tweede Kamer-simulatie. Het moet eerst antwoord geven op:
 
@@ -73,7 +73,8 @@ Open `index.html` in een browser.
 - `mockups/01-overnzicht.html` - startfase, standpunten en partijprogramma;
 - `mockups/02-beleidskaarten.html` - verkiezing en zetelresultaat;
 - `mockups/03-coalitiekamer.html` - coalitie en regeerakkoord;
-- `mockups/04-maandresultaat.html` - eerste beleidsdilemma na de coalitie.
+- `mockups/04-maandresultaat.html` - eerste beleidsdilemma na de coalitie;
+- `mockups/05-nieuws.html` - fase 5, het consequentieartikel op basis van een arbitraire totalewaarde.
 
 
 

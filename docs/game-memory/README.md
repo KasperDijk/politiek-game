@@ -15,6 +15,7 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`systems/policy-instruments-v1.md`](systems/policy-instruments-v1.md)  -  eerste zeven beleidsinstrumenten voor SP, VVD, PvdAâ€“GroenLinks, CDA en JA21.
 - [`world/party-profiles-v1.md`](world/party-profiles-v1.md)  -  voorlopige thema-profielen voor de vijf fictieve/verkiezingsgeïnspireerde partijtypen.
 - [`content/real-dilemmas/README.md`](content/real-dilemmas/README.md)  -  10 neutrale politieke en geopolitieke dilemma's met `used=0/1`.
+- [`content/consequentie-artikelen/README.md`](content/consequentie-artikelen/README.md) - latere kranten-/gevolgsberichten met referentiewaarden.
 - [`content/persiflage/README.md`](content/persiflage/README.md)  -  persiflages en satirische spelkeuzes. De eerste catalogus bevat 20 records, elk gekoppeld aan een bron-dilemma.
 - [`meetings/README.md`](meetings/README.md)  -  vergader-notities, alternatieven en eigen redenering.
 - [`meetings/2026-12-27-brainstorm-en-structuur.md`](meetings/2026-12-27-brainstorm-en-structuur.md)  -  eerste uitgebreide ontwerpoverleg.

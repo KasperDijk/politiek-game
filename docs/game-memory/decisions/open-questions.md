@@ -47,6 +47,7 @@
 
 - [ ] Hoeveel partijen worden in versie 1 ondersteund? Ten minste drie coalitiepartners naast minder relevante partijopties wordt onderzocht.
 - [ ] Welk minimaal en maximaal partijgewicht maakt samenwerking, blokkade of weigering interessant zonder binair te worden?
+- [ ] Welke definitieve formule bepaalt in fase 5 de coalitie-, concessie- en keuzewaarde van een consequentieartikel?
 - [ ] Welke concrete concessies worden aangeboden door een goede, pragmatische en onwelgevallige coalitiepartner?
 - [ ] Hoe ziet een volledig voorbeeld-coalitieakkoord eruit met standpunten, dogma's, concessies, uitzonderingen, uitvoeringsvoorwaarden en blokkades?
 - [ ] Welke positieve en negatieve partijstandpunten krijgt iedere voorbeeldpartner in de coalitiebouwer?
