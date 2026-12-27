@@ -1,155 +1,275 @@
-# Schrijfwijzer voor humor en dialoog
+﻿# Schrijfwijzer voor humor en dialoog
 
-**Status:** Voorgesteld  
-**Doel:** korte, gevarieerde politieke humor schrijven die helder blijft als game-UI.
+**Status:** Vastgesteld voor contentcreatie
 
-## Kernregel
+## Hoofddoel
 
-Een grap moet op zichzelf werken, precies op de plek waar de speler hem leest. De speler hoeft geen vorige popup, partijlore, voetnoot of toelichting te kennen. Als de tekst na het lezen nog uitgelegd moet worden, herschrijf of schrap hem. Leg grappen nooit uit in de game.
+Schrijf korte, natuurlijke en speelse Nederlandse teksten die begrijpelijk blijven in een game-interface.
 
-De mechaniek blijft altijd duidelijk zonder de grap. Toon keuze, kosten, direct effect en eventuele vertraging letterlijk. Humor is de extra laag, niet de gebruiksaanwijzing.
+Een goede tekst is:
 
-## Specifieke humorreferenties
+1. grammaticaal correct;
+2. in één lezing begrijpelijk;
+3. duidelijk verbonden aan het politieke of maatschappelijke dilemma;
+4. grappig zonder een uitleg na te laten;
+5. kort genoeg voor een kaart, knop, melding of titel.
 
-### Democracy 4
+Als een tekst slecht klinkt, onjuist is of een vreemde constructie gebruikt, geldt automatisch: herschrijf hem of verwijder hem. Maak nooit een grap met de leesfout als bescherming.
 
-- Gebruik een concreet herkenbaar politiek-of-mediadetail als komische kern.
-- Houd beleidsuitleg en comedy gescheiden: eerst wat er gebeurt, daarna één korte satirische draai.
-- Draag een grap niet met een lang onderdeelnaam of onbekend acroniem.
+## Grondregel
 
-### Tropico 6
+Humor staat los van de spelmechaniek.
 
-- Laat satire voortkomen uit een bestaand, duidelijk karakterperspectief of bestuurspersoon.
-- Gebruik niet in iedere melding dezelfde dictatuur-, beloften- of wereldleiderstem.
-- Gebruik geen echte persoon, partij of gebeurtenis als de enige reden waarom een tekst grappig is.
+- Mechaniek: “Woningbouw +8; natuurkwaliteit -3.”
+- Humor: “De natuur krijgt een bouwvergunning, maar wel eerst in de wachtrij.”
 
-## Komische gereedschappen
+De speler moet ook zonder de humorregel begrijpen wat hij kiest en wat er verandert. Leg een grap nooit uit met een extra zin.
 
-Dit zijn beproefde schrijftechnieken, geen formule die elke tekst grappig maakt. De theorie van incongruentie beschrijft hoe een verwachting kan omslaan; stand-uphandboeken als John Vorhaus' *The Comic Toolbox* en Greg Dean's *Step by Step to Stand-Up Comedy* behandelen onder meer premisse, setup en punch. Gebruik ze als schrijfambacht, niet als garantie of wet.
+## Nederlandse taalregels
 
-- **Komische premisse:** formuleer eerst de herkenbare politieke tegenstrijdigheid in één zin. Bijvoorbeeld: "De overheid belooft minder formulieren en lanceert een formulier om dat te meten." Als de premisse geen helder onderwerp heeft, is de grap waarschijnlijk alleen willekeur.
-- **Setup en punch:** zet één verwachting neer en draai die op het laatste betekenisvolle woord of zinsdeel om. Stop zodra de draai duidelijk is.
-- **Misdirection:** stuur kort naar een aannemelijke lezing en geef dan een andere, nog steeds logische lezing. Verstop geen noodzakelijke spelinformatie in de misleiding.
-- **Compressie en economie:** verwijder aanloop, herhaling en uitleg. Lees hardop; schrap alles wat de punch niet scherper maakt.
-- **Specificiteit:** vervang "de politiek doet iets raars" door één concreet loket, formulier, belofte, memo, overleg of zichtbaar detail.
-- **Variatie:** wissel understatement, precieze observatie, bureaucratische formulering, omkering, statusgedrag en absurditeit af. Gebruik niet telkens dezelfde grapstructuur.
-- **Volwassen toon:** kies droge precisie boven flauwe rijm, geforceerde woordgrappen, grove grappen of slapstick; absurditeit werkt alleen als een politieke premisse haar draagt.
-- **Stem:** laat een instelling, partij of spreker spreken vanuit een herkenbaar belang. Geen personage hoeft de grap achteraf aan de speler te duiden.
+### Hard vereiste
 
-### Nederlands en Engels
+- Gebruik bestaande Nederlandse woorden in natuurlijke woordvolgorde.
+- Controleer onderwerp, werkwoord, lidwoord, meervoud en de juiste tijd.
+- Gebruik geen willekeurige samenstellingen, pseudo-ambtelijke woorden of brokstukken van andere zinnen.
+- Gebruik geen onbestaande acroniemen of verzonnen bureaucratische jargon zonder duidelijke betekenis.
+- Vermijd woorden die alleen lijken te klinken als Nederlands of automatisch zijn vertaald.
+- Schrijf geen te lange zin om een korte grap te maken.
+- Lees iedere tekst hardop.
 
-Schrijf eerst idiomatisch in de taal van de game; vertaal geen woordgrap letterlijk. Bewaar de functie en maak een nieuwe formulering die in de doeltaal zelfstandig werkt.
+### Voorkeur
 
-| Nederlands | Engels |
-|---|---|
-| Kies concrete werkwoorden en gewone Nederlandse zinsbouw. Vermijd ambtelijke zelfstandige naamwoorden, stapels samenstellingen en Engels klinkende woordgrappen als een eenvoudig Nederlands detail sterker is. | Lees hardop op natuurlijk ritme. Gebruik korte woorden en actieve formuleringen; contractions passen alleen als ze bij de spreker en interface-stem passen. |
-| Gebruik jargon alleen wanneer het de politieke inzet verduidelijkt. Laat een onbekend acroniem nooit de punch dragen. | Gebruik idiomatische formuleringen in plaats van letterlijke vertalingen; laat jargon nooit de enige route naar de grap zijn. |
+- Actieve formuleringen: “Het kabinet voert minder controle uit” in plaats van “Minder controle wordt door het kabinet uitgevoerd.”
+- Concrete zelfstandige naamwoorden: “loket”, “vergunning”, “woning”, “boer”, “begroting”, “kamer”.
+- Bekende werkwoorden: “uitstellen”, “versnellen”, “verbreden”, “beperken”, “vergelijken”, “toezeggen”.
+- Eén hoofdgedachte per regel.
+- Een natuurlijke spreektaal op volwassen niveau.
 
-De Nederlandse keuze voor begrijpelijke overheidstaal sluit aan bij de aanpak van **Direct Duidelijk**; de Engelstalige redactieprincipes sluiten aan bij Microsoft's Style Guide: "bigger ideas, fewer words", "get to the point fast" en overtollige woorden schrappen. Dit zijn taal- en redactierichtlijnen, geen humoronderzoek.
+### Vermijd
 
-## Teksthiërarchie
+- “Het Meest Bepaalde Meeterbureau”.
+- “Staatshoek”, “werkteloze instroomgarantie” of andere willekeurige fictieve termen zonder functie.
+- Zinnen waarin drie werkwoorden of drie negaties op elkaar volgen.
+- Rijm om het rijm, zoals “bellen in de sellen”.
+- Afleidende Engelse termen wanneer een gewoon Nederlands woord sterker is.
+- Slappe, overdrijvende woordspeling en kinderachtige uitroepen.
 
-1. **Feit:** wat is er gebeurd of wat staat er op het spel?
-2. **Keuze:** wat kan de speler doen?
-3. **Gevolg:** wat verandert direct, wat later, en wat kost het?
-4. **Humor:** één optionele, zelfstandige draai.
+## Specificiteit en zelf redeneren
 
-Als ruimte krap is, schrap humor vóór je een feit, risico of effect schrapt. Tooltips, numerieke modifiers, waarschuwingen en bevestigingen blijven functioneel en letterlijk.
+De humor moet voortkomen uit een herkenbare situatie.
 
-## Formaten en huislimieten
+Een bruikbare volgorde:
 
-Dit zijn redactionele startlimieten, geen onderzoeksnormen. Tel variabele waarden als één woord; pas aan na leesbaarheidstests.
+1. Noem het echte dilemma neutraal.
+2. Kies het concrete systeemproces dat het sterkst kan worden uitvergroot.
+3. Kies de maatschappelijke of bureaucratische tegenstrijdigheid.
+4. Schrijf één korte observatie of omkering.
+5. Controleer of de tekst ook werkt zonder de rest van de spelwereld.
 
-| Teksttype | Formaat | Richtlimiet |
-|---|---|---:|
-| Alert | Gebeurtenis of actie eerst; eventueel één droge bijzin. | 3-7 woorden |
-| Crisistitel | Concreet onderwerp; geen inside joke nodig. | 2-6 woorden |
-| Crisisbericht | Eén zin met situatie en inzet; geen tweede zin die de grap uitlegt. | 12-24 woorden |
-| Keuzeknop | Werkwoord + concrete actie. | 2-6 woorden |
-| Keuzeomschrijving | Wat wordt gedaan en voor wie/waarom. | 6-14 woorden |
-| Gevolg | Mechanisch effect eerst; vertraging of onzekerheid letterlijk benoemen. | 4-10 woorden |
-| Coalitiebericht | Spreker/partij + standpunt of voorwaarde. | 8-16 woorden |
-| Tooltip/modifier | Feit, waarde, duur of voorwaarde. Geen grap. | 8-20 woorden |
-| Nieuwsheadline | Eén gebeurtenis, één concreet beeld. | 4-9 woorden |
+Voorbeeld:
 
-### Bouwstenen
+- Dilemma: meer woningen versus natuurbehoud.
+- Proces: elke bouwkeuze vereist meerdere procedures.
+- Omdraaiing: een bouwvergunning krijgt zelfs een aparte natuurvergunning.
+- Bruikbare tekst: “Eerst een bouwvergunning. Dan een vergunning om te bouwen op natuurgronden.”
 
-- **Alert:** `[wat veranderde] -> [wat vraagt aandacht]`.
-- **Crisis:** `titel` + `situatie en inzet` + keuzes met afzonderlijke, letterlijke gevolgen.
-- **Keuze:** `werkwoord + actie`; vermeld kosten en begunstigde in omschrijving of direct ernaast.
-- **Gevolg:** `[effect] [nu/na N maanden]`; toon onzekerheid als onzekerheid, niet als punchline.
-- **Coalitiebericht:** `[spreker]: [concrete voorwaarde of eis]`.
-- **Tooltip:** `[waarde/effect] + [oorzaak of voorwaarde] + [duur]`.
+Dit werkt alleen als de tweede helft inderdaad een mechanisch verschil kan vertegenwoordigen.
 
-## Toon en escalatie
+## Grapconstructie
 
-| Niveau | Gebruik | Richting |
-|---|---|---|
-| 0 - Neutraal | Cijfers, spelregels, risico's, verlies, urgente waarschuwingen. | Letterlijk, zonder punchline. |
-| 1 - Droog | Routine-update of lichte politieke frictie. | Korte observatie, spaarzaam. |
-| 2 - Satirisch | Belofte, communicatie, ceremonie, partij- of bestuursgedrag. | Duidelijke premisse en één draai. |
-| 3 - Absurd | Zeldzame, lage-inzet-persiflage. | Eén onverwacht maar begrijpelijk detail. |
+Gebruik één van deze eenvoudige constructies:
 
-Laat escalatie niet automatisch de ernst van de crisis volgen: hoe groter de mogelijke schade voor burgers, hoe neutraler en duidelijker de informatie. Richt satire op instituties, prikkels, procedures, macht en publieke presentatie; maak kwetsbare groepen niet zelf de grap.
+### 1. Bureaucratische uitwerking
 
-## Zelfstandige-punch-test
+Een regelmatige procedure krijgt een logisch maar overdreven gevolg.
 
-Lees alleen de regel, zonder titel, vorige popup, partijprofiel of uitleg. De tekst slaagt als:
+Voorbeeld: “Het ministerie registreert minder regels. Het registratieformulier daarvoor is echter negen pagina’s lang.”
 
-- de situatie en de bedoeling onmiddellijk herkenbaar zijn;
-- de punch zonder voorkennis of tweede zin te begrijpen is;
-- één regel één hoofdgrap bevat;
-- de speler de mechaniek en consequentie ook zonder grap helder heeft;
-- de formulering hardop natuurlijk klinkt in het Nederlands of Engels waarin hij staat.
+### 2. Ondersteboven draaien
 
-Bij twijfel: haal contextafhankelijke verwijzingen weg, maak het detail concreter, verkort de setup of schrap de grap. Voeg geen uitleg toe om de grap te redden.
+Een ongewilde uitkomst volgt uit een goed bedoelde oplossing.
 
-## Afkeurchecklist
+Voorbeeld: “Het programma beloofde sneller wonen. De snelste weg blijkt een onderzoek naar mogelijke vertragingen.”
 
-Schrap of herschrijf als de tekst:
+### 3. Ironische precisie
 
-- een voetnoot, lore, voorgeschiedenis of uitleg nodig heeft;
-- alleen grappig is omdat de speler een echte persoon, partij of nieuwsfeit herkent;
-- een woordspeling letterlijk uit een andere taal is vertaald;
-- meerdere grappen in één korte UI-regel stapelt;
-- kosten, waarschuwing, keuze of numeriek effect verhult;
-- willekeurige absurditeit gebruikt zonder relatie met de politieke situatie;
-- dezelfde doelwit- en punchstructuur herhaalt die net al gebruikt is;
-- burgers die schade ondervinden belachelijk maakt in plaats van beleid of bestuur;
-- eindigt met een zin die vertelt hoe de speler de grap moet begrijpen.
+Een ambtelijke, zakelijke toon maakt het conflict opvallender.
+
+Voorbeeld: “De woningen zijn gereed. De toedeling vindt plaats zodra de toedelingscommissie is samengesteld.”
+
+### 4. Persoonlijk karakter
+
+Een partij, ambtenaar of instelling spreekt vanuit een herkenbaar belang.
+
+Voorbeeld: “De bondgenoten willen versterking, maar pas na het officiële begrotingsoverleg.”
+
+### 5. Droge observatie
+
+Een precieze observatie met weinig versiering.
+
+Voorbeeld: “Meer toezicht. Minder papier. Minder toezicht voor wie het papier invult.”
+
+## Teksttypen
+
+### Titels
+
+- maximaal 6 woorden;
+- duidelijk onderwerp;
+- geen onbekende naam nodig;
+- geen dubbele punt met uitleg;
+- geen rare eigennaam als alleen grap.
+
+Goed: “Een vergunning voor de vergunning”
+
+Niet goed: “Het nationale vergunningsdier van het ministerie”
+
+### Keuze of knop
+
+- werkwoord + object;
+- geen dubbele actie;
+- 2 tot 6 woorden.
+
+Goed:
+
+- “Bouw direct door”
+- “Wacht op onderzoek”
+- “Geef gemeenten meer ruimte”
+
+Niet goed:
+
+- “Maak een oplossing rond het mogelijk bouwen”
+- “Voer de gevraagde ontwikkelingskeuze uit”
+
+### Keuzebeschrijving
+
+- leg direct uit wat de keuze doet;
+- voeg alleen daarna een droge of ironische draai toe;
+- maximaal 14 woorden.
+
+Goed:
+
+- “Sneller bouwen op bestaande aansluitingen.”
+- “De natuur krijgt extra beschermingsgeld, maar bouwtrajecten vertragen.”
+
+Niet goed:
+
+- “Bouw op een wijze waardoor het in de bestaande situatie wellicht snel mogelijk wordt.”
+
+### Gevolg
+
+Gebruik een feitelijke vorm:
+
+- “Woningbouw +4; begroting -2.”
+- “Besluit komt na 2 maanden.”
+- “Coalitiesteun +12; partijgewicht -4.”
+
+Geen woordgrap in dezelfde regel als een belangrijke berekening.
+
+### Crisismelding
+
+- benoem eerst het probleem;
+- benoem daarna de urgentie;
+- gebruik hooguit één satirische frase.
+
+Goed:
+
+- “Het net is vol. Nieuwe woningen moeten wachten op een nieuwe aansluiting.”
+
+Niet goed:
+
+- “Het net heeft een stroomloze toekomstplanificatie en vraagt om gewilde wachttijd.”
+
+### Coalitiebericht
+
+Formuleer als herkenbare partijzin:
+
+- wie spreekt;
+- wat hij wil;
+- welke tegenprestatie hij vraagt.
+
+Goed:
+
+- “CDA: meer woningruimte voor gemeenten, in ruil voor een landelijk bouwkader.”
+
+Niet goed:
+
+- “CDA: we vinden dat onze bouwconcessie het gemeenschappelijke voorgoed vertegenwoordigt.”
+
+## Toonvariatie
+
+Gebruik afwisselend:
+
+- neutraal voor risico, verlies en urgente zaken;
+- droog voor cijfers en routinebesluiten;
+- ironisch voor tegenstrijdige communicatie;
+- bureaucratisch voor procedures;
+- karaktergedreven voor partijen of coalitieleden;
+- zeldzaam absurd voor een heldere overdreven uitkomst.
+
+Niet iedere regel moet humor bevatten.
+
+Hoe ernstiger de crisis of maatschappelijke schade, hoe directer en neutraler de vormgeving.
+
+## Lezen zonder context
+
+Lees iedere tekst zonder titel, partijprofiel en vorige melding.
+
+De tekst slaagt alleen als:
+
+- het onderwerp direct herkenbaar is;
+- de zin natuurlijk klinkt;
+- er geen onbestaande term nodig is;
+- de humor niet alleen werkt via een echte persoon of partijnaam;
+- de spelkeuze zonder grap nog duidelijk is;
+- er geen tweede zin nodig is om de grap uit te leggen.
+
+## Afkeurtest
+
+Schrap of herschrijf een tekst wanneer:
+
+- er rare werkwoordcombinaties staan;
+- de tekst niet hardop natuurlijk klinkt;
+- de grap een onbegrijpelijke nieuwbedachte term nodig heeft;
+- een acroniem of woordspeling wordt uitgelegd;
+- een kwetsbare groep het doelwit is;
+- satire de belangrijke keuze bedekt;
+- de tekst één opmerking herhaalt die de speler net las;
+- een grap uit een echte partijnaam komt maar zonder die naam niets zegt;
+- een willekeurige absurde naam is gebruikt terwijl het systeemproces zelf al duidelijk genoeg is.
+
+## Herschrijfproces
+
+Bij een slechte tekst:
+
+1. haal alle humor weg;
+2. schrijf een neutrale, grammaticaal correcte basiszin;
+3. voeg één concreet detail toe;
+4. draai één verwachting om;
+5. verwijder zinnen en bijwoorden;
+6. lees het resultaat hardop;
+7. verwijder de grap als hij alleen met uitleg werkt.
 
 ## Voorbeelden
 
-**Fictief, niet-canoniek.** Illustratieve tekst en effecten; geen bestaande gamecontent of vastgestelde balanswaarden.
+Fictieve voorbeelden, geen canonieke gameinhoud.
 
-| UI-plek | Voorbeeld |
-|---|---|
-| Alert | **Werkgroep zoekt voorzitter** |
-| Crisistitel | **Een vergunning voor de brug** |
-| Crisisbericht | De brug is af, maar mag pas open zodra de vergunning voor de brug zelf is goedgekeurd. |
-| Keuzeknop | **Open de brug** |
-| Keuzeomschrijving | Laat verkeer door voordat de volgende spits begint. |
-| Gevolg | **Mobiliteit +1; juridisch risico stijgt.** |
-| Keuzeknop | **Wacht op toestemming** |
-| Gevolg | **Geen juridisch risico; mobiliteit daalt deze maand.** |
-| Coalitiebericht | **Groene Alliantie:** "We steunen de begroting zodra de windmolens officieel cultureel erfgoed zijn." |
-| Tooltip | **Uitvoeringskracht -1.** Het ministerie heeft één team beschikbaar voor nieuwe projecten. |
+- “De overheid beloofde minder regels. De nieuwe aanvraag daarvoor krijgt een eigen loket.”
+- “Het rapport over het rapport is net zo lang als het rapport.”
+- “De vergadering eindigt zodra iedereen akkoord gaat dat er nog een vergadering moet komen.”
+- “Nieuwe woningen wachten op netcapaciteit. Het netwerk wacht op nieuwe plannen.”
+- “CDA: meer gemeentelijke ruimte, mits het bouwtempo landelijk wordt gemeten.”
 
-## Bronnen
+## Bronnen voor schrijfkwaliteit
 
-### Humor en schrijven
+- Stanford Encyclopedia of Philosophy, “Humor”: https://plato.stanford.edu/entries/humor/
+- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not* (1994).
+- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie (2000).
+- Gebruiker Centraal, Direct Duidelijk: https://www.gebruikercentraal.nl/themas/direct-duidelijk/
+- Microsoft Writing Style Guide, Top 10 tips: https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice
 
-- Stanford Encyclopedia of Philosophy, ["Humor"](https://plato.stanford.edu/entries/humor/), met name §4, "The Incongruity Theory". Conceptueel overzicht; geen handleiding voor gegarandeerde grappen.
-- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not*, Silman-James Press, 1994. Praktijkboek over onder meer komische premisse en constructie.
-- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie, Heinemann, 2000. Praktijkboek over stand-upgrapstructuur en ontwikkeling.
-- Gebruiker Centraal, [Direct Duidelijk](https://www.gebruikercentraal.nl/themas/direct-duidelijk/). landelijke beweging voor begrijpelijke overheidscommunicatie.
-- Microsoft, [Top 10 tips for Microsoft style and voice](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice). Engelse stijlgids over beknoptheid, snel tot de kern komen en revisie.
+### Inhoudelijke game-inspiratie
 
-### Games en recensies
+- *Democracy 4*: gebruik één herkenbaar mediatrucje, politieke stunt of specifiek beleidsdetail als komische kern. Houd beleidsuitleg apart en begrijpelijk.
+- *Tropico 6*: laat satire uit een karakter, bestuurlijke rol of beloftenlogica komen. Gebruik niet overal dezelfde dictator- of verkiezingsstem.
 
-- Positech Games, [*Democracy 4*](https://www.positech.co.uk/democracy4/), officiële productbeschrijving.
-- Steam, [*Democracy 4*](https://store.steampowered.com/app/1410710/Democracy_4/), officiële winkelpagina en screenshots: [Corporation Tax](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410710/ss_af543b338f85e863b23a2f2b6e6687edf21e0c4c.600x338.jpg) en [Potential Media Stunts](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1410710/ss_b78a26fad507bc2a538b4b2084d76db7747cbe16.600x338.jpg).
-- Steam, [*Tropico 6*](https://store.steampowered.com/app/492720/Tropico_6/), officiële winkelpagina en [screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/492720/ss_c16410e4fd74ef21eeb2b689240d0ab879b9144a.600x338.jpg).
-- Alec Meer, [*Tropico 6 review*](https://www.rockpapershotgun.com/tropico-6-review), *Rock Paper Shotgun*, maart 2019. Reviewoordeel, geen representatieve meting.
-
-**Geraadpleegd 27 december 2026.** De analyse gebruikt publiek zichtbare winkelpagina's, screenshots, recensies en schrijfbronnen; conclusies over dit project zijn ontwerpaanbevelingen, geen claims over interne gamecode.
+Geraadpleegd op 27 december 2026.
