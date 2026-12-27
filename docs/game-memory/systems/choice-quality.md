@@ -58,6 +58,24 @@ Mogelijke mechanismen:
 - onomkeerbare reputatieschade;
 - grotere afhankelijkheid van een onwelgevallig partner.
 
+## Standpuntpunten
+
+Gekozen standpunten tellen positieve en negatieve punten op in herkenbare categorieën.
+
+- pluspunten maken een passende latere keuze goedkoper, geloofwaardiger of uitvoerbaarder;
+- minpunten maken een tegengestelde keuze kostbaarder of uitvoeringslastiger;
+- een latere keuze kan meerdere categorieën tegelijk beïnvloeden;
+- de partij kan een keuze tegen haar standpunten uitvoeren, maar dat moet zichtbaar zijn.
+
+Een keuze toont waar mogelijk:
+
+- de standpuntbonus;
+- de standpunttegenstand;
+- welk gekozen standpunt het effect veroorzaakt;
+- welk later kernbeleid duurder of makkelijker wordt.
+
+Zie `standpoint-points.md` voor de V0.1-categorieën en voorbeelden.
+
 ## Koppeling aan partijgewicht
 
 Voor elke keuze moet worden vastgelegd:

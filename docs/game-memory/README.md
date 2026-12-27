@@ -11,6 +11,7 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`systems/dutch-political-cycle.md`](systems/dutch-political-cycle.md) — Nederlandse verkiezings- en kabinetsformatiecyclus.
 - [`systems/mechanics.md`](systems/mechanics.md) — beleidsinstrumenten, idealen, geloofwaardigheid, stemmen en verkiezingen.
 - [`systems/choice-quality.md`](systems/choice-quality.md) — sterke, kostbare en slechte politieke keuzes.
+- [`systems/standpoint-points.md`](systems/standpoint-points.md) — positieve en negatieve standpuntpunten voor latere keuzes.
 - [`systems/policy-instruments-v1.md`](systems/policy-instruments-v1.md) — eerste zeven beleidsinstrumenten voor SP, VVD, PvdA–GroenLinks, CDA en JA21.
 - [`world/party-profiles-v1.md`](world/party-profiles-v1.md) — voorlopige thema-profielen voor de vijf fictieve/verkiezingsgeïnspireerde partijtypen.
 - [`content/real-dilemmas/README.md`](content/real-dilemmas/README.md) — 10 neutrale politieke en geopolitieke dilemma's met `used=0/1`.
