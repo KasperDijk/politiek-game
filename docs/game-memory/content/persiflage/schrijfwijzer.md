@@ -1,275 +1,151 @@
-﻿# Schrijfwijzer voor humor en dialoog
+# Schrijfwijzer voor humor
 
-**Status:** Vastgesteld voor contentcreatie
+**Status:** Vastgesteld voor het schrijven van grappen
 
 ## Hoofddoel
 
-Schrijf korte, natuurlijke en speelse Nederlandse teksten die begrijpelijk blijven in een game-interface.
+Schrijf korte, natuurlijke en volwassen humor over politiek en maatschappij.
 
-Een goede tekst is:
+Een goede grap:
 
-1. grammaticaal correct;
-2. in één lezing begrijpelijk;
-3. duidelijk verbonden aan het politieke of maatschappelijke dilemma;
-4. grappig zonder een uitleg na te laten;
-5. kort genoeg voor een kaart, knop, melding of titel.
+1. gebruikt grammaticaal correct Nederlands;
+2. is in één lezing begrijpelijk;
+3. heeft een herkenbare politieke of maatschappelijke tegenstrijdigheid;
+4. bevat één onverwachte draai;
+5. hoeft niet te worden uitgelegd;
+6. werkt zonder kennis van spelregels, partijprogramma's of andere achtergrondinformatie.
 
-Als een tekst slecht klinkt, onjuist is of een vreemde constructie gebruikt, geldt automatisch: herschrijf hem of verwijder hem. Maak nooit een grap met de leesfout als bescherming.
+Verwijder een grap wanneer hij alleen werkt na een eerdere zin, voetnoot of uitleg.
 
-## Grondregel
+## Basiswerkvorm
 
-Humor staat los van de spelmechaniek.
+Werk in vijf stappen:
 
-- Mechaniek: “Woningbouw +8; natuurkwaliteit -3.”
-- Humor: “De natuur krijgt een bouwvergunning, maar wel eerst in de wachtrij.”
+1. Kies één concreet onderwerp.
+2. Beschrijf wat iemand verwacht.
+3. Kies de tegenstrijdigheid of omkering.
+4. Maak van de laatste woorden een verrassende uitkomst.
+5. Lees de grap hardop en verwijder alles wat niet nodig is.
 
-De speler moet ook zonder de humorregel begrijpen wat hij kiest en wat er verandert. Leg een grap nooit uit met een extra zin.
+Voorbeeld:
 
-## Nederlandse taalregels
+- Situatie: een overheid beloofde minder regels.
+- Verwachting: minder administratie.
+- Omdraaiing: de aanpak om regels te verminderen krijgt een eigen aanvraag.
+- Grap: “De overheid wil minder regels. Het formulier daarvoor heeft elf vragen.”
 
-### Hard vereiste
+## Nederlandse taal
 
-- Gebruik bestaande Nederlandse woorden in natuurlijke woordvolgorde.
-- Controleer onderwerp, werkwoord, lidwoord, meervoud en de juiste tijd.
-- Gebruik geen willekeurige samenstellingen, pseudo-ambtelijke woorden of brokstukken van andere zinnen.
-- Gebruik geen onbestaande acroniemen of verzonnen bureaucratische jargon zonder duidelijke betekenis.
-- Vermijd woorden die alleen lijken te klinken als Nederlands of automatisch zijn vertaald.
-- Schrijf geen te lange zin om een korte grap te maken.
+### Eisen
+
+- Controleer onderwerp, werkwoord, lidwoord, meervoud en tijd.
+- Gebruik gewone Nederlandse woorden.
+- Vermijd verzonnen bureaucratische namen zonder duidelijke functie.
+- Vermijd pseudo-woorden, rare samenstellingen en letterlijk vertaalde woordgrappen.
+- Vermijd rijm om het rijm.
+- Vermijd kinderachtige uitroepen en overdreven slapstick.
+- Gebruik maximaal één hoofdgedachte per zin.
 - Lees iedere tekst hardop.
 
 ### Voorkeur
 
-- Actieve formuleringen: “Het kabinet voert minder controle uit” in plaats van “Minder controle wordt door het kabinet uitgevoerd.”
-- Concrete zelfstandige naamwoorden: “loket”, “vergunning”, “woning”, “boer”, “begroting”, “kamer”.
-- Bekende werkwoorden: “uitstellen”, “versnellen”, “verbreden”, “beperken”, “vergelijken”, “toezeggen”.
-- Eén hoofdgedachte per regel.
-- Een natuurlijke spreektaal op volwassen niveau.
+- Kies concrete onderwerpen: loket, vergadering, vergunning, begroting, partij, gemeente of minister.
+- Kies gewone werkwoorden: uitstellen, versnellen, wijzigen, beperken of afschaffen.
+- Gebruik understatement en droge precisie.
+- Laat de politieke instantie het doelwit zijn, niet kwetsbare burgers.
 
 ### Vermijd
 
-- “Het Meest Bepaalde Meeterbureau”.
-- “Staatshoek”, “werkteloze instroomgarantie” of andere willekeurige fictieve termen zonder functie.
-- Zinnen waarin drie werkwoorden of drie negaties op elkaar volgen.
-- Rijm om het rijm, zoals “bellen in de sellen”.
-- Afleidende Engelse termen wanneer een gewoon Nederlands woord sterker is.
-- Slappe, overdrijvende woordspeling en kinderachtige uitroepen.
+- Willekeurige samenstellingen die alleen vreemd klinken.
+- Onbestaande acroniemen of verzonnen jargon.
+- Zinnen met drie werkwoorden of drie negaties.
+- Een grap die pas duidelijk wordt na een voetnoot.
+- Een echte persoon of partij als enige reden om de grap grappig te vinden.
 
-## Specificiteit en zelf redeneren
+## Soorten korte grappen
 
-De humor moet voortkomen uit een herkenbare situatie.
+### Bureaucratische uitwerking
 
-Een bruikbare volgorde:
+Een gewone procedure krijgt een logisch maar overdreven gevolg.
 
-1. Noem het echte dilemma neutraal.
-2. Kies het concrete systeemproces dat het sterkst kan worden uitvergroot.
-3. Kies de maatschappelijke of bureaucratische tegenstrijdigheid.
-4. Schrijf één korte observatie of omkering.
-5. Controleer of de tekst ook werkt zonder de rest van de spelwereld.
+Voorbeeld: “Het rapport over minder papier is vijftig pagina's lang.”
 
-Voorbeeld:
+### Omdraaiing
 
-- Dilemma: meer woningen versus natuurbehoud.
-- Proces: elke bouwkeuze vereist meerdere procedures.
-- Omdraaiing: een bouwvergunning krijgt zelfs een aparte natuurvergunning.
-- Bruikbare tekst: “Eerst een bouwvergunning. Dan een vergunning om te bouwen op natuurgronden.”
+Een goed bedoelde oplossing veroorzaakt haar eigen tegengestelde probleem.
 
-Dit werkt alleen als de tweede helft inderdaad een mechanisch verschil kan vertegenwoordigen.
+Voorbeeld: “De woningzoeker krijgt een kaart om sneller te vinden waar geen huizen zijn.”
 
-## Grapconstructie
+### Ironische precisie
 
-Gebruik één van deze eenvoudige constructies:
+Een zakelijke toon laat het conflict zien.
 
-### 1. Bureaucratische uitwerking
+Voorbeeld: “De vergadering begint zodra iedereen heeft bevestigd dat hij nog geen datum heeft gekozen.”
 
-Een regelmatige procedure krijgt een logisch maar overdreven gevolg.
-
-Voorbeeld: “Het ministerie registreert minder regels. Het registratieformulier daarvoor is echter negen pagina’s lang.”
-
-### 2. Ondersteboven draaien
-
-Een ongewilde uitkomst volgt uit een goed bedoelde oplossing.
-
-Voorbeeld: “Het programma beloofde sneller wonen. De snelste weg blijkt een onderzoek naar mogelijke vertragingen.”
-
-### 3. Ironische precisie
-
-Een ambtelijke, zakelijke toon maakt het conflict opvallender.
-
-Voorbeeld: “De woningen zijn gereed. De toedeling vindt plaats zodra de toedelingscommissie is samengesteld.”
-
-### 4. Persoonlijk karakter
-
-Een partij, ambtenaar of instelling spreekt vanuit een herkenbaar belang.
-
-Voorbeeld: “De bondgenoten willen versterking, maar pas na het officiële begrotingsoverleg.”
-
-### 5. Droge observatie
+### Droge observatie
 
 Een precieze observatie met weinig versiering.
 
 Voorbeeld: “Meer toezicht. Minder papier. Minder toezicht voor wie het papier invult.”
 
-## Teksttypen
+### Karakterstem
 
-### Titels
+Een partij, ambtenaar of instelling spreekt vanuit een herkenbaar belang.
 
-- maximaal 6 woorden;
-- duidelijk onderwerp;
-- geen onbekende naam nodig;
-- geen dubbele punt met uitleg;
-- geen rare eigennaam als alleen grap.
+Voorbeeld: “De burgemeester wil minder regels, zodra eerst alle uitzonderingen zijn geregeld.”
 
-Goed: “Een vergunning voor de vergunning”
+## Variatie
 
-Niet goed: “Het nationale vergunningsdier van het ministerie”
+Wissel af tussen:
 
-### Keuze of knop
+- droog;
+- bureaucratisch;
+- ironisch;
+- maatschappelijk observatief;
+- karaktergedreven;
+- zeldzaam absurd.
 
-- werkwoord + object;
-- geen dubbele actie;
-- 2 tot 6 woorden.
+Gebruik niet bij iedere grap dezelfde omdraaiing. Herhaal niet steeds dezelfde overheidsinstantie, ministerie, comité of formuleringen.
 
-Goed:
+Hoe ernstiger het onderwerp, hoe eenvoudiger en neutraler de grap.
 
-- “Bouw direct door”
-- “Wacht op onderzoek”
-- “Geef gemeenten meer ruimte”
+## Afrondingsregels
 
-Niet goed:
+Een grap is gereed als:
 
-- “Maak een oplossing rond het mogelijk bouwen”
-- “Voer de gevraagde ontwikkelingskeuze uit”
+- hij hardop natuurlijk klinkt;
+- hij in één lezing begrijpbaar is;
+- hij geen voorkennis over het onderwerp nodig heeft;
+- hij geen partijnaam nodig heeft om te werken;
+- hij niet alleen grappig is door rare taal;
+- hij precies één onverwachte conclusie heeft;
+- hij de politieke situatie scherper maakt in plaats van verwarring te veroorzaken.
 
-### Keuzebeschrijving
+Als een grap uitleg nodig heeft:
 
-- leg direct uit wat de keuze doet;
-- voeg alleen daarna een droge of ironische draai toe;
-- maximaal 14 woorden.
+1. maak het onderwerp concreter;
+2. verkort de aanloop;
+3. haal onbekende termen weg;
+4. schrijf een duidelijkere verwachte uitkomst;
+5. schrap de grap als de omkering daarna nog steeds voorkennis vereist.
 
-Goed:
+## Afkeurtcriteria
 
-- “Sneller bouwen op bestaande aansluitingen.”
-- “De natuur krijgt extra beschermingsgeld, maar bouwtrajecten vertragen.”
+Herschrijf of verwijder de grap wanneer:
 
-Niet goed:
+- hij grammaticaal onduidelijk is;
+- hij willekeurige nieuwe woorden gebruikt;
+- hij alleen werkt als de lezer een echte persoon of partij kent;
+- hij een kwetsbare groep belachelijk maakt;
+- hij meerdere omkeringen in één zin heeft;
+- hij een grap vertelt in plaats van een situatie op te leveren;
+- hij de punchline pas in een tweede zin verklaart;
+- hij geen herkenbare tegenstrijdigheid bevat.
 
-- “Bouw op een wijze waardoor het in de bestaande situatie wellicht snel mogelijk wordt.”
+Geraadpleegde bronnen:
 
-### Gevolg
-
-Gebruik een feitelijke vorm:
-
-- “Woningbouw +4; begroting -2.”
-- “Besluit komt na 2 maanden.”
-- “Coalitiesteun +12; partijgewicht -4.”
-
-Geen woordgrap in dezelfde regel als een belangrijke berekening.
-
-### Crisismelding
-
-- benoem eerst het probleem;
-- benoem daarna de urgentie;
-- gebruik hooguit één satirische frase.
-
-Goed:
-
-- “Het net is vol. Nieuwe woningen moeten wachten op een nieuwe aansluiting.”
-
-Niet goed:
-
-- “Het net heeft een stroomloze toekomstplanificatie en vraagt om gewilde wachttijd.”
-
-### Coalitiebericht
-
-Formuleer als herkenbare partijzin:
-
-- wie spreekt;
-- wat hij wil;
-- welke tegenprestatie hij vraagt.
-
-Goed:
-
-- “CDA: meer woningruimte voor gemeenten, in ruil voor een landelijk bouwkader.”
-
-Niet goed:
-
-- “CDA: we vinden dat onze bouwconcessie het gemeenschappelijke voorgoed vertegenwoordigt.”
-
-## Toonvariatie
-
-Gebruik afwisselend:
-
-- neutraal voor risico, verlies en urgente zaken;
-- droog voor cijfers en routinebesluiten;
-- ironisch voor tegenstrijdige communicatie;
-- bureaucratisch voor procedures;
-- karaktergedreven voor partijen of coalitieleden;
-- zeldzaam absurd voor een heldere overdreven uitkomst.
-
-Niet iedere regel moet humor bevatten.
-
-Hoe ernstiger de crisis of maatschappelijke schade, hoe directer en neutraler de vormgeving.
-
-## Lezen zonder context
-
-Lees iedere tekst zonder titel, partijprofiel en vorige melding.
-
-De tekst slaagt alleen als:
-
-- het onderwerp direct herkenbaar is;
-- de zin natuurlijk klinkt;
-- er geen onbestaande term nodig is;
-- de humor niet alleen werkt via een echte persoon of partijnaam;
-- de spelkeuze zonder grap nog duidelijk is;
-- er geen tweede zin nodig is om de grap uit te leggen.
-
-## Afkeurtest
-
-Schrap of herschrijf een tekst wanneer:
-
-- er rare werkwoordcombinaties staan;
-- de tekst niet hardop natuurlijk klinkt;
-- de grap een onbegrijpelijke nieuwbedachte term nodig heeft;
-- een acroniem of woordspeling wordt uitgelegd;
-- een kwetsbare groep het doelwit is;
-- satire de belangrijke keuze bedekt;
-- de tekst één opmerking herhaalt die de speler net las;
-- een grap uit een echte partijnaam komt maar zonder die naam niets zegt;
-- een willekeurige absurde naam is gebruikt terwijl het systeemproces zelf al duidelijk genoeg is.
-
-## Herschrijfproces
-
-Bij een slechte tekst:
-
-1. haal alle humor weg;
-2. schrijf een neutrale, grammaticaal correcte basiszin;
-3. voeg één concreet detail toe;
-4. draai één verwachting om;
-5. verwijder zinnen en bijwoorden;
-6. lees het resultaat hardop;
-7. verwijder de grap als hij alleen met uitleg werkt.
-
-## Voorbeelden
-
-Fictieve voorbeelden, geen canonieke gameinhoud.
-
-- “De overheid beloofde minder regels. De nieuwe aanvraag daarvoor krijgt een eigen loket.”
-- “Het rapport over het rapport is net zo lang als het rapport.”
-- “De vergadering eindigt zodra iedereen akkoord gaat dat er nog een vergadering moet komen.”
-- “Nieuwe woningen wachten op netcapaciteit. Het netwerk wacht op nieuwe plannen.”
-- “CDA: meer gemeentelijke ruimte, mits het bouwtempo landelijk wordt gemeten.”
-
-## Bronnen voor schrijfkwaliteit
-
-- Stanford Encyclopedia of Philosophy, “Humor”: https://plato.stanford.edu/entries/humor/
-- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not* (1994).
-- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie (2000).
-- Gebruiker Centraal, Direct Duidelijk: https://www.gebruikercentraal.nl/themas/direct-duidelijk/
-- Microsoft Writing Style Guide, Top 10 tips: https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice
-
-### Inhoudelijke game-inspiratie
-
-- *Democracy 4*: gebruik één herkenbaar mediatrucje, politieke stunt of specifiek beleidsdetail als komische kern. Houd beleidsuitleg apart en begrijpelijk.
-- *Tropico 6*: laat satire uit een karakter, bestuurlijke rol of beloftenlogica komen. Gebruik niet overal dezelfde dictator- of verkiezingsstem.
+- Stanford Encyclopedia of Philosophy, “Humor": https://plato.stanford.edu/entries/humor/
+- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not*, 1994.
+- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie, 2000.
 
 Geraadpleegd op 27 december 2026.

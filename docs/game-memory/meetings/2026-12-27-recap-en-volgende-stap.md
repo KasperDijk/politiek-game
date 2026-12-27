@@ -30,7 +30,7 @@
     - echte politieke/geopolitieke dilemma”s;
     - daaruit afgeleide persiflages.
 11. De 20 eerste persiflages zijn herschreven via een zelfstandige-punch-test en zijn gekoppeld aan 10 bron-dilemma”s.
-12. Een humor- en interfacecopywijzer is toegevoegd op basis van stand-upconstructie en specifieke, beperkte humorreferenties uit Democracy 4 en Tropico 6.
+12. Een schrijfwijzer voor humor is toegevoegd. Zij behandelt alleen natuurlijke taal, zelfredzaamheid, toon, constructie en afkeuring van onbegrijpelijke grappen.
 
 ## Planningstatus
 

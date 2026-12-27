@@ -23,7 +23,7 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`meetings/2026-12-27-partijprofielen-en-instrumenten.md`](meetings/2026-12-27-partijprofielen-en-instrumenten.md)  -  SP, VVD, PvdAâ€“GroenLinks, CDA en JA21.
 - [`meetings/2026-12-27-dilemmacatalogus.md`](meetings/2026-12-27-dilemmacatalogus.md)  -  bron-dilemma's en persiflages.
 - [`meetings/2026-12-27-persiflages-nieuweversie.md`](meetings/2026-12-27-persiflages-nieuweversie.md)  -  herschreven humorcatalogus.
-- [`meetings/2026-12-27-humor-en-interfacecopy.md`](meetings/2026-12-27-humor-en-interfacecopy.md)  -  humorregels en referenties.
+- [`meetings/2026-12-27-humorschrijfregels.md`](meetings/2026-12-27-humorschrijfregels.md) - regels die uitsluitend over het schrijven van grappen gaan.
 - [`systems/simulation.md`](systems/simulation.md)  -  indicatoren, relaties, tijd, geopolitiek en causaliteit.
 - [`systems/governance.md`](systems/governance.md)  -  partijen, regering, coalities, macht en verkiezingen.
 - [`development/startup-roadmap.md`](development/startup-roadmap.md)  -  gefaseerde productontwikkeling en besliscriteria.
