@@ -56,6 +56,16 @@ Het prototype gebruikt tijdelijke waarden en geen volledige Tweede Kamer-simulat
 - Definitieve verkiezingsbalans;
 - Definitieve visuele stijl.
 
+## Interface-status in v0.1
+
+Iedere kaart geeft direct aan of zij een keuze of een vastgesteld resultaat is:
+
+- **KEUZE**: klikbaar programmaonderdeel, partner, concessie of beleidsreactie.
+- **GEKOZEN**: geselecteerde optie met groen label en checkmark.
+- **VAST RESULTAAT**: verkiezingsuitslag of andere niet-aanpasbare toestand.
+
+Vaste uitslagen hebben geen sterke hoverstijl en zijn niet interactief. Geselecteerde opties blijven duidelijk zichtbaar na de selectie.
+
 ## Mockups
 
 Open `index.html` in een browser.
