@@ -9,7 +9,8 @@ Gebruik omgekeerde chronologische volgorde zodra meer besluiten worden toegevoeg
 | 2026-12-27 | Kernconcept | Satire volgt onder meer uit kettingeffecten en tegenstrijdige belangen, niet alleen uit tekst. | Vastgesteld | Brainstormaantekeningen |
 | 2026-12-27 | Beleidrepresentatie | “Draaiknop” is een metafoor voor een beleidsrichting; visuele invoervorm moet nog worden uitgewerkt en mag elke geschikte representatie gebruiken. | Vastgesteld | Gebruikersbesluit |
 | 2026-12-27 | Geheugen | Het gameontwerp wordt onderhouden in gescheiden documenten voor visie, wereld, systeem, ontwikkeling en besluiten. | Vastgesteld | Deze repositoriale setup |
-| 2026-12-27 | Kernlus | Een ronde werkt als inzicht → keuze → gevolg → leren en gebruikt een maandelijkse structuur. | Vastgesteld voor vertical slice | Gebruikersbesluit |
+| 2026-12-27 | Kernlus | De primaire spelcyclus is: partijpositionering → verkiezingsprogramma → verkiezingen/zetels → coalitievorming → regeerakkoord → beleidsdilemma's. Maanden zijn later. | Vastgesteld voor ontwerp | Gebruikerscorrectie |
+| 2026-12-27 | Maandstructuur | De maandlus is niet essentieel voor de eerste doorlopende demo. Later kan zij vertragingen, crisisduur en uitvoering tonen. | Vastgesteld voor planning | Gebruikerscorrectie |
 | 2026-12-27 | Dilemma's | Meerdere gelijktijdige dilemma's kunnen verschijnen; één centrale crisis krijgt prioriteit en de rest wordt geparkeerd in Normal Mode. | Vastgesteld voor eerste ontwerp | Gebruikersbesluit |
 | 2026-12-27 | Partijidentiteit | Standpunten, visie en dogma's worden voor verkiezingen bepaald en werken als positieve en negatieve partijgewichtscategorieën. | In onderzoek | Gebruikersbesluit: puntmodel nog open |
 | 2026-12-27 | Coalitievorming | Dilemma's moeten de coalitie-akkoordfase verbinden aan gepolderde concessies en partijgewicht. | In onderzoek | Gebruikersbesluit; exacte onderhandeling open |
@@ -27,7 +28,7 @@ Gebruik omgekeerde chronologische volgorde zodra meer besluiten worden toegevoeg
 | 2026-12-27 | Partijkeuze in coalitie | De game heeft meer fictieve partijen dan spelerspartij en één coalitiepartner. Coalitievorming biedt een goede partner, een minder goed passende maar mogelijke partner en verdere relevante partijen om onderhandeling te creëren. | Vastgesteld voor ontwerp | Gebruikersbesluit |
 | 2026-12-27 | Keuzekwaliteit | Een optie kan sterk passen, minder goed maar mogelijk zijn, of slecht zijn doordat zij latere kernbeleidsuitvoering actief blokkeert of onhoudbaar maakt. | Vastgesteld voor ontwerpsystemen | Gebruikersbesluit |
 | 2026-12-27 | Cardgame v0.1 | De eerste demonstratie wordt een losse HTML-cardgame-mockup met vier momenten: overzicht, beleidskaarten, coalitieconcessie en maandresultaat. | Vastgesteld voor prototype | Gebruikersbesluit |
-| 2026-12-27 | Eerste vervolgstap | Voordat code wordt geschreven, wordt een drie-maands papieren scenario getest met vier instrumenten, vijf partijtypes, een centrale crisis, twee geparkeerde dilemma's, een coalitieconcessie en directe/vertraagde gevolgen. | Vastgesteld voor planning | Sessie-recap |
+| 2026-12-27 | Eerste vervolgstap | Voordat code wordt geschreven, wordt een papieren politieke cyclus getest met vier instrumenten, vijf partijtypes, een centrale crisis, twee geparkeerde dilemma's, een coalitieconcessie en directe/vertraagde gevolgen. | Vastgesteld voor planning | Sessie-recap |
 | 2026-12-27 | Slechte keuzes | Slechte keuzes krijgen geen uitsluitend abstracte puntstraf. Zij veranderen concreet uitvoerbaarheid, geloofwaardigheid, partijsteun, coalitieondersteuning of latere beleidsvrijheid en worden zichtbaar verklaard. | Vastgesteld voor ontwerpsystemen | Gebruikersbesluit |
 
 ## Beslissingsformat

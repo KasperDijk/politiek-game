@@ -131,7 +131,7 @@ Laat verschillende spelstrategieën tegen elkaar rijden:
 
 ## V1-hypothese
 
-Eerst wordt een eenvoudige papieren lus van drie maanden gespeeld. Alleen na positieve begrip- en voortspelsignalen wordt een korte, herhaalbare run van twaalf maanden ontworpen met een verkiezing aan het einde.
+Eerst wordt een eenvoudige papieren politieke cyclus gespeeld: standpunten, verkiezing, zetels, coalitie, regeerakkoord en beleidsdilemma. Alleen na positieve begrip- en voortspelsignalen wordt een korte, herhaalbare run van twaalf maanden ontworpen met een verkiezing aan het einde.
 
 V1 bevat:
 

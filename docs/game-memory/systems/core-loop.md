@@ -1,20 +1,30 @@
-# Kernlus en rondestructuur
+# Kernlus en politieke cyclus
 
-**Status:** Vastgesteld voor eerste ontwerprichting; exacte tijdsduur en uitvoeringsinterface zijn open.
+**Status:** Vastgesteld voor eerste ontwerprichting; exacte tijdsduur, maanduitvoering en UI zijn later open.
 
 ## Beoogde ervaring
 
-De speler doorloopt in één ronde:
+De speler doorloopt:
 
-`inzicht → keuze → gevolg → leren → volgende keuze`
+`standpunt → partijprogramma → verkiezing → zetels → coalitie → regeerakkoord → beleidsdilemma → volgend besluit`
 
-De kerntwijfel is: hoe behoud ik mijn partijidentiteit, regeer ik samen met coalitiepartners en reageer ik op gelijktijdige maatschappelijke druk?
+De kerntwijfel is: welke partijidentiteit bouw ik op, hoeveel macht verkrijg ik, welke concessies neem ik aan en kan ik daarna mijn beleid uitvoeren?
+
+## Primaire fasen
+
+1. Partijpositionering: idealen, standpunten en dogma's kiezen.
+2. Programma: standpunten bundelen tot een verkiezingsprogramma.
+3. Verkiezingen: stemmen worden verdeeld over fictieve partijen.
+4. Zetelresultaat: iedere partij krijgt een zetelmacht.
+5. Coalitiebouwer: een meerderheid van 76+ wordt gezocht.
+6. Regeerakkoord: gezamenlijke standpunten, concessies en uitvoeringsgrenzen worden vastgelegd.
+7. Beleidsdilemma's: pas na de coalitie komen speelbare maatschappelijke keuzes.
 
 ## Maandronde
 
-**Besluit:** een speelronde heeft een maandelijke structuur, niet een vrije of jaarlijkse vaste duur.
+**Besluit:** de maandlus is later uit te werken en is niet essentieel voor de eerste contentcyclus.
 
-Een ronde bevat:
+Wanneer geïmplementeerd kan een maand:
 
 1. overzicht van de actuele toestand;
 2. gangbare beleidsinstrumenten en hun relevante representatie;
@@ -73,20 +83,22 @@ Een coalitie-akkoord moet:
 
 ## Verwerkingsvolgorde
 
-1. Selecteer crisis en dilemma's.
-2. Bekijk verwachte en mogelijke effecten.
-3. Kies beleidsaanpassingen.
-4. Onderhandel over akkoord, concessies en uitzonderingen.
-5. Bevestig en verwerk ronde.
-6. Pas indicatoren, relaties, verhalen en geloofwaardigheid aan.
-7. Toon een begrijpelijke feedbackkaart met oorzaak, direct effect en vertraagd vervolg.
+1. Kies standpunten, idealen en dogma's.
+2. Bundel het resultaat tot een partijprogramma.
+3. Verwerk verkiezingsuitslag, stemmen en zetels.
+4. Kies mogelijke coalitiepartners en toets de meerderheid.
+5. Onderhandel over concessies en uitzonderingen.
+6. Leg het gezamenlijke regeerakkoord vast.
+7. Laat pas daarna beleidsdilemma's en maatschappelijke gevolgen volgen.
+8. Toon uitleg van programma, verkiezingskracht, coalitieconcessie en uitvoerbaar beleid.
 
-## Succescriterium van de ronde
+## Succescriterium van de cyclus
 
-Een ronde is goed ontworpen wanneer een speler zonder formulekennis kan beantwoorden:
+Een cyclus is goed ontworpen wanneer een speler zonder formulekennis kan beantwoorden:
 
-- Welke situatie was urgent?
-- Welke belangen botsten?
-- Wat deed ik en wat heb ik opgegeven?
-- Waarom veranderde de uitkomst?
-- Welke informatie heeft mijn volgende ronde gewijzigd?
+- Welke partijidentiteit wilde ik vormen?
+- Welke steun en hoeveel zetels kreeg mijn partij?
+- Waarom kon ik met deze partijen een meerderheid vormen?
+- Welke concessies deed ik voor een coalitie?
+- Welk beleid kon ik na het regeerakkoord nog uitvoeren?
+- Waarom ontstond een volgend dilemma vanuit mijn eerdere keuze?

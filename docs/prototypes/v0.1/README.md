@@ -2,66 +2,65 @@
 
 **Status:** Experimentele demo-mockups, niet als finale game-UI beschouwen.
 
-## Doel van het spel
+## Doel van het volledige spel
 
-Het volledige spel wil de speler laten ervaren dat politiek niet alleen gaat over een technisch juiste oplossing, maar over het tegelijk in balans houden van:
+Het volledige spel laat de speler ervaren dat politiek niet alleen gaat over een technisch juiste oplossing, maar over het kiezen van standpunten, het verwerven van verkiezingsmacht en het maken van uitvoerbare coalities.
 
-- maatschappelijke gevolgen;
-- begroting en uitvoeringsruimte;
-- partijidentiteit en eigenbelang;
-- geloofwaardigheid;
-- stemmen en steun;
-- coalitiepartners en hun concessies.
+De speler vormt een partij en probeert:
 
-De speler bestuurt een fictieve politieke partij. Het doel is niet automatisch om het land perfect te maken. De speler moet een gewenste koers kunnen uitvoeren terwijl onverwachte crises, partner eisen en verkiezingsdruk zijn politieke mogelijkheden beperken.
+- standpunten en dogma's in een partijprogramma te brengen;
+- bij verkiezingen voldoende stemmen en zetels te behalen;
+- met andere partijen een meerderheid van 76 zetels te bereiken;
+- concessies te maken in een regeerakkoord;
+- het afgesproken beleid daarna uit te voeren in maatschappelijke dilemma's.
+
+De speler hoeft het land niet automatisch perfect te maken. Het doel is een persoonlijke koers mogelijk maken ondanks tegenstemmers, partnerverplichtingen, beperkte uitvoeringskracht en maatschappelijke gevolgen.
 
 ## Doel van v0.1
 
-v0.1 test alleen of de belangrijkste politieke keuze leesbaar en interessant voelt.
+v0.1 test de eerste vier politieke fasen voordat maanden of een complete economie worden toegevoegd:
 
-In een solo-speelsessie moet de speler:
+1. standpunten kiezen;
+2. een partijprogramma samenstellen;
+3. verkiezingen simuleren en zetels verdelen;
+4. een coalitie met 76 zetels en een regeerakkoord bouwen;
+5. daarna een eerste beleidsdilemma tonen.
 
-1. één centrale crisis lezen;
-2. twee achtergronddilemma's herkennen;
-3. drie of minder beleidskaarten kiezen;
-4. een coalitieconcessie beoordelen;
-5. direct en vertraagd gevolg begrijpen;
-6. na drie maanden besluiten of zijn koers uitvoerbaar is gebleven.
+Het prototype gebruikt tijdelijke waarden en geen volledige Tweede Kamer-simulatie. Het moet eerst antwoord geven op:
 
-Het prototype gebruikt handmatige waarden en geen volledige simulatie. Het moet eerst antwoord geven op:
-
-- Verstaat de speler de crisis zonder uitleg?
-- Zijn keuzes echt verschillend?
-- Voelt een concessie als een afruil in plaats van een numerieke straf?
-- Begrijpt de speler vertraagde gevolgen?
-- Willen de speler en testgroep verder spelen?
+- Begrijpt de speler hoe standpunten een programma vormen?
+- Voelt een selectie van standpunten als een politieke identiteit?
+- Is het resultaat van stemmen en zetels zelfstandig leesbaar?
+- Kan de speler realistisch tussen coalitiepartners kiezen?
+- Zijn concessies begrijpelijke afruilen?
+- Zijn gekozen standpunten herkenbaar terug te zien in het regeerakkoord en het eerste dilemma?
 
 ## v0.1 inhoud
 
-- Drie maanden;
-- Eén centrale crisis per maand;
-- Twee geparkeerde dilemma-kaarten;
-- Vier beleidsinstrumentkaarten;
-- Vijf partijprofielen: SP, VVD, PvdA-GroenLinks, CDA en JA21;
-- Eén coalitieconcessie;
-- Drie hoofdmeters: uitvoerbaarheid, geloofwaardigheid en steun;
-- Eén verkiezingsresultaat aan het einde.
+- Vijf fictieve partijtypes op basis van SP, VVD, PvdA-GroenLinks, CDA en JA21;
+- Een korte selectie standpunten en drie hoofddogma's;
+- Een enkel verkiezingsmoment;
+- 150 zetels en een vereiste meerderheid van 76;
+- Een eenvoudige coalitiebouwer;
+- Een kort regeerakkoord met maximaal drie concessies;
+- Een eerste beleidsdilemma na de coalitie;
+- Geen essentiële maandcycli.
 
 ## Niet in v0.1
 
 - Kaart, regio's of geopolitiek;
-- Complete verkiezingsengine;
+- Een complete politieke cyclus met maanden;
+- Tweede Kamerprocedure, Senaat of Raad van State als gedetailleerde systemen;
 - Multiplayer;
-- Lange campagnestorylines;
-- Nauwkeurige economie of bestuurscode;
-- Grote partij-, media- en dorpsystemen;
-- Finale visuele stijl.
+- Grote media- en dorpsystemen;
+- Definitieve verkiezingsbalans;
+- Definitieve visuele stijl.
 
 ## Mockups
 
 Open `index.html` in een browser.
 
-- `mockups/01-overnzicht.html` - maand-, crisis- en meterweergave;
-- `mockups/02-beleidskaarten.html` - keuze en consequentie;
-- `mockups/03-coalitiekamer.html` - concessies en partijgewicht;
-- `mockups/04-maandresultaat.html` - directe/vertraagde feedback.
+- `mockups/01-overnzicht.html` - startfase, standpunten en partijprogramma;
+- `mockups/02-beleidskaarten.html` - verkiezing en zetelresultaat;
+- `mockups/03-coalitiekamer.html` - coalitie en regeerakkoord;
+- `mockups/04-maandresultaat.html` - eerste beleidsdilemma na de coalitie.

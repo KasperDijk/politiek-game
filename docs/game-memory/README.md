@@ -7,7 +7,8 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`brainstorm.md`](brainstorm.md) — oorspronkelijke 750-regelige brainstorm, behouden als bronmateriaal.
 - [`vision.md`](vision.md) — kernconcept, rode draad, doelen en ontwerpgrenzen.
 - [`world/story-and-world.md`](world/story-and-world.md) — setting, toon, fictieve wereld en maatschappelijke groepen.
-- [`systems/core-loop.md`](systems/core-loop.md) — maandronde, crisisprioriteit, dilemma's, coalities en identiteit.
+- [`systems/core-loop.md`](systems/core-loop.md) — partijprogramma, verkiezingen, coalities, regeerakkoord en latere dilemmafase.
+- [`systems/dutch-political-cycle.md`](systems/dutch-political-cycle.md) — Nederlandse verkiezings- en kabinetsformatiecyclus.
 - [`systems/mechanics.md`](systems/mechanics.md) — beleidsinstrumenten, idealen, geloofwaardigheid, stemmen en verkiezingen.
 - [`systems/choice-quality.md`](systems/choice-quality.md) — sterke, kostbare en slechte politieke keuzes.
 - [`systems/policy-instruments-v1.md`](systems/policy-instruments-v1.md) — eerste zeven beleidsinstrumenten voor SP, VVD, PvdA–GroenLinks, CDA en JA21.

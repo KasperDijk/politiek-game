@@ -8,7 +8,7 @@ Valideer eerst de beslislus, niet een brede engine. Bouw pas productiearchitectu
 
 De hoofdvraag van de startupfase is:
 
-> Vinden spelers het overtuigend om maandelijks een centrale crisis te oplossen, gelijktijdige dilemma's te parkeren, beleidsinstrumenten te gebruiken, partijgewicht te bewaren en coalitieconcessies te maken?
+> Vinden spelers het overtuigend om standpunten in een partijprogramma te zetten, via verkiezingen zetels te winnen, een coalitie met 76+ zetels te vormen en pas daarna beleidsdilemma's uit te voeren?
 
 ## Fase 1 — conceptvalidatie
 
@@ -31,17 +31,20 @@ Criteria:
 
 ## Fase 2 — papieren/prototypeklus
 
-**Directe vervolgactie:** speel een drie-maands scenario met vier beleidsinstrumenten, vijf partijtypes, één centrale crisis, twee geparkeerde dilemma’s, één coalitieconcessie en directe én vertraagde gevolgen.
+**Directe vervolgactie:** speel een eerste politieke cyclus met partijstandpunten, een verkiezingsuitslag, één coalitie met 76+ zetels, een regeerakkoord en pas daarna één beleidsdilemma. Maanden en uitgewerkte vertragingen worden niet gebruikt in dit experiment.
 
-Test drie maanden met:
+Test één complete politieke cyclus met:
 
-- één centrale crisis;
-- twee geparkeerde dilemma’s;
-- enkele beleidsinstrumenten;
-- meerdere partijprofielen, met een goede, een minder passende pragmatische en een verdere coalitieoptie;
-- direct effect;
-- vertraagd effect;
-- één coalitieconcessie.
+- enkele standpunten, idealen en dogma’s;
+- een zelf samengesteld partijprogramma;
+- vijf partijprofielen;
+- een verkiezingsuitslag met 150 zetels;
+- een goede partner, een minder passende partner en een dure partner;
+- één coalitieconcessie;
+- een regeerakkoord;
+- één eerste beleidsdilemma na de coalitie.
+
+Maanden, crises en uitgebreide tijdsvertragingen komen pas nadat deze cyclus begrijpelijk werkt.
 
 De waarden zijn tijdelijk en handmatig aan te passen.
 
@@ -51,14 +54,16 @@ Doel: of de lus interessant en legitiem moeilijk is voordat code wordt gebouwd.
 
 Bouw alleen:
 
-- eenvoudige toestand;
-- maandverwerking;
-- crisis en dilemma-volgorde;
-- beleidskeuzes;
-- direct/vertraagd effect;
+- eenvoudige partijpositionering;
+- partijprogrammasamenstelling;
+- verkiezingsuitslag en zetelverdeling;
+- coalitiepartners en meerderheid;
+- regeerakkoord en concessies;
+- één beleidsdilemma na de coalitie;
 - partijgewicht;
-- één concessiemechaniek;
 - restart en voortgang.
+
+Maanden, vertraagde crises en uitgebreide beleidsketens worden pas in latere iteraties toegevoegd.
 
 Nog niet nodig:
 
@@ -77,14 +82,14 @@ Een complete, korte representatieve scenariocyclus met samenhangende interface e
 
 De slice moet aantoonbaar bevatten:
 
-- centrale crisis;
-- minimaal één geparkeerde dilemma-terugkeer;
-- samenhangende beleidskeuze;
-- onmiddellijke feedback;
-- vertraagde gevolgketting;
-- coalitieconcessie;
-- partijidentiteitsgevolg;
-- uitlegbare volgende maand.
+- standpunten en een partijprogramma;
+- verkiezing en zetelverdeling;
+- coalitiepartners en een meerderheid van 76+;
+- een regeerakkoord;
+- coalitieconcessies;
+- partijidentiteitsgevolgen;
+- een eerste beleidsdilemma dat door het programma en akkoord wordt beïnvloed;
+- momenten om later maanden en vertragingen toe te voegen.
 
 ## Fase 5 — productiewijziging
 
@@ -128,11 +133,12 @@ Niet in V1 tenzij een playtest ze essentieel maakt:
 
 Ga door als:
 
-- spelers de maandelijkse kernlus in eigen woorden kunnen beschrijven;
-- keuzes verschillend en begrijpelijk voelen;
-- directe en vertraagde gevolgen uitvoerig kunnen worden verklaard;
-- de crisis-dilemma-coalitiecombinatie spanning geeft;
-- enkele spelers weer een maand willen spelen;
+- spelers partijstandpunten en partijprogramma in eigen woorden kunnen beschrijven;
+- spelers het verschil tussen stemmen en zetels begrijpen;
+- verschillende coalities een echte afruil geven;
+- het regeerakkoord latere uitvoeringsruimte zichtbaar begrenst;
+- het eerste beleidsdilemma betekenisvol volgt uit eerdere keuzes;
+- enkele spelers de cyclus opnieuw willen spelen;
 - de volgende technische stap een benoemde onzekerheid test.
 
 Stop, vereenvoudig of pivot wanneer:
