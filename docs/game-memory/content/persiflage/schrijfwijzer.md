@@ -1,151 +1,178 @@
-# Schrijfwijzer voor humor
+﻿# Schrijfwijzer voor persiflage-dilemma's
 
-**Status:** Vastgesteld voor het schrijven van grappen
+**Status:** Vastgesteld voor het schrijven van gamecontent
 
-## Hoofddoel
+## Doel
 
-Schrijf korte, natuurlijke en volwassen humor over politiek en maatschappij.
+Schrijf fictieve politieke dilemma's die in de game als werkelijkheid worden gepresenteerd.
 
-Een goede grap:
+De speler ziet geen bronverwijzing, geen duiding van “dit komt uit het echte leven” en geen uitleg dat een tekst satire is. De satirische tekst kan wel humor bevatten, maar moet zodanig geloofwaardig zijn dat een speler hem kan behandelen als een werkelijk vraagstuk binnen de fictieve staat.
 
-1. gebruikt grammaticaal correct Nederlands;
-2. is in één lezing begrijpelijk;
-3. heeft een herkenbare politieke of maatschappelijke tegenstrijdigheid;
-4. bevat één onverwachte draai;
-5. hoeft niet te worden uitgelegd;
-6. werkt zonder kennis van spelregels, partijprogramma's of andere achtergrondinformatie.
+## Twee lagen
 
-Verwijder een grap wanneer hij alleen werkt na een eerdere zin, voetnoot of uitleg.
+### 1. Echte dilemmas als input
 
-## Basiswerkvorm
+De map `real-dilemmas` bevat echte of erkende maatschappelijke tegenstellingen. Deze records:
 
-Werk in vijf stappen:
+- worden door niemand direct in de game getoond;
+- dienen alleen als onderwerp, bron en redactionele basis;
+- krijgen `used=0` zolang er nog geen persiflage uit is geschreven;
+- krijgen `used=1` zodra er tenminste één persiflage-dilemma uit is ontwikkeld.
 
-1. Kies één concreet onderwerp.
-2. Beschrijf wat iemand verwacht.
-3. Kies de tegenstrijdigheid of omkering.
-4. Maak van de laatste woorden een verrassende uitkomst.
-5. Lees de grap hardop en verwijder alles wat niet nodig is.
+### 2. Persiflages als fictieve gamecontent
 
-Voorbeeld:
+De map `persiflage` bevat speelbare fictieve dilemma's.
 
-- Situatie: een overheid beloofde minder regels.
-- Verwachting: minder administratie.
-- Omdraaiing: de aanpak om regels te verminderen krijgt een eigen aanvraag.
-- Grap: “De overheid wil minder regels. Het formulier daarvoor heeft elf vragen.”
+Een persiflage:
 
-## Nederlandse taal
+- heeft een geloofwaardige fictieve titel;
+- bevat een duidelijke politieke situatie;
+- laat een echte afruil zien;
+- biedt minimaal twee keuzes;
+- heeft begrijpelijke directe en latere gevolgen;
+- mag subtiele of bureaucratische humor bevatten;
+- mag nooit herkenbaar als losse grap in een werkelijkheid worden geplaatst.
 
-### Eisen
+De speler hoort in deze content niet te weten dat een standpunt afkomstig is uit een echt politiek onderwerp.
 
-- Controleer onderwerp, werkwoord, lidwoord, meervoud en tijd.
-- Gebruik gewone Nederlandse woorden.
-- Vermijd verzonnen bureaucratische namen zonder duidelijke functie.
-- Vermijd pseudo-woorden, rare samenstellingen en letterlijk vertaalde woordgrappen.
-- Vermijd rijm om het rijm.
-- Vermijd kinderachtige uitroepen en overdreven slapstick.
-- Gebruik maximaal één hoofdgedachte per zin.
-- Lees iedere tekst hardop.
+## Persiflageprincipe
 
-### Voorkeur
+Humor ontstaat uit een geloofwaardige keten:
 
-- Kies concrete onderwerpen: loket, vergadering, vergunning, begroting, partij, gemeente of minister.
-- Kies gewone werkwoorden: uitstellen, versnellen, wijzigen, beperken of afschaffen.
-- Gebruik understatement en droge precisie.
-- Laat de politieke instantie het doelwit zijn, niet kwetsbare burgers.
+```text
+politieke situatie
++  uitvoeringsverplichting
++  administratieve, economische of juridische tegenkracht
++  overdreven maar logische consequentie
+= fictief, geloofwaardig dilemma
+```
 
-### Vermijd
+De absurditeit moet dus als gevolg van het systeem of de procedure ontstaan. De humor moet niet alleen in een rare naam, woordspeling of losse punchline zitten.
 
-- Willekeurige samenstellingen die alleen vreemd klinken.
-- Onbestaande acroniemen of verzonnen jargon.
-- Zinnen met drie werkwoorden of drie negaties.
-- Een grap die pas duidelijk wordt na een voetnoot.
-- Een echte persoon of partij als enige reden om de grap grappig te vinden.
+## Toon
 
-## Soorten korte grappen
+Gunstige basistonen:
 
-### Bureaucratische uitwerking
+- serieus voor het dilemma zelf;
+- droog voor rapporten, besluiten en commissies;
+- bureaucratisch voor procedures en uitzonderingen;
+- ironisch voor de tegenstrijdigheid in het besluit;
+- zeldzaam absurd voor een consequentie die uit het gekozen beleid volgt.
 
-Een gewone procedure krijgt een logisch maar overdreven gevolg.
+Ongewenste tonen:
 
-Voorbeeld: “Het rapport over minder papier is vijftig pagina's lang.”
+- kinderachtige woordgrappen;
+- slapstick;
+- expliciete grapuitleg;
+- overdreven real-personenimitatie;
+- beledigende termen voor kwetsbare groepen;
+- een zelfverklarend “dit is satire”-taalgebruik.
 
-### Omdraaiing
+## Geschikte structuur
 
-Een goed bedoelde oplossing veroorzaakt haar eigen tegengestelde probleem.
+Schrijf elk dilemma als natuurlijke gamecopy:
 
-Voorbeeld: “De woningzoeker krijgt een kaart om sneller te vinden waar geen huizen zijn.”
+1. **Naam:** concrete fictieve situatie.
+2. **Inleiding:** wat is er gebeurd en waarom is een besluit nodig?
+3. **Achtergrond:** welk bestaande systeem, beleid of akkoord levert de spanning op?
+4. **Keuze:** wat kan de speler concreet beslissen?
+5. **Effect:** welk voordeel ontstaat en welke prijs volgt?
+6. **Volgend dossier:** waarom kan dit later terugkomen?
 
-### Ironische precisie
+## Voorbeeld in goede stijl
 
-Een zakelijke toon laat het conflict zien.
+### Minder goede maar geloofwaardige voorbeeldtekst
 
-Voorbeeld: “De vergadering begint zodra iedereen heeft bevestigd dat hij nog geen datum heeft gekozen.”
+**Crisis: De herstalaanvraag**
 
-### Droge observatie
+De provincie heeft 14 verzoeken ontvangen voor een nieuwe herstroute. Elke aanvraag moet afzonderlijk worden beoordeeld, maar het ministerie heeft slechts één team dat de aanvragen kan verwerken.
 
-Een precieze observatie met weinig versiering.
+De gemeente wil om 10.000 woningen te bouwen. Het wacht nu op de uitslag van een toets die pas kan beginnen nadat het ministeriële team beschikbaar is.
 
-Voorbeeld: “Meer toezicht. Minder papier. Minder toezicht voor wie het papier invult.”
+**Keuzes:**
 
-### Karakterstem
+- Beperk woningbouw tot projecten met een bestaande aanvraag.
+- Geef provincies tijdelijke beslissingsbevoegdheid.
+- Stel een extra commissie in om de wachtrij te beoordelen.
 
-Een partij, ambtenaar of instelling spreekt vanuit een herkenbaar belang.
+**Geloofwaardige satirische ondertoon:**
 
-Voorbeeld: “De burgemeester wil minder regels, zodra eerst alle uitzonderingen zijn geregeld.”
+De commissie krijgt aanvankelijk als taak om te onderzoeken hoe de wachtrij sneller kan worden verkort. Haar eerste aanbeveling is dat alle gemeenten voortaan één gezamenlijke wachtrij gebruiken.
 
-## Variatie
+Dit is geen uitroepende grap of een random fictieve naam. Het is een overdreven maar begrijpelijk gevolg van uitvoeringsprocedures.
 
-Wissel af tussen:
+## Wat een speler niet moet merken
 
-- droog;
-- bureaucratisch;
-- ironisch;
-- maatschappelijk observatief;
-- karaktergedreven;
-- zeldzaam absurd.
+De speler hoeft niet te horen:
 
-Gebruik niet bij iedere grap dezelfde omdraaiing. Herhaal niet steeds dezelfde overheidsinstantie, ministerie, comité of formuleringen.
+- dat het echte dilemma uit een database komt;
+- dat een ander echt onderwerp als inspiratie dient;
+- dat een tekst letterlijk persiflage is;
+- dat een humorregel achter de woorden zit;
+- dat het doel is om het dilemma minder serieus te maken.
 
-Hoe ernstiger het onderwerp, hoe eenvoudiger en neutraler de grap.
+Alleen de tekst en gevolgen tellen.
 
-## Afrondingsregels
+## Wat een speler wel moet merken
 
-Een grap is gereed als:
+De speler moet wel kunnen begrijpen:
 
-- hij hardop natuurlijk klinkt;
-- hij in één lezing begrijpbaar is;
-- hij geen voorkennis over het onderwerp nodig heeft;
-- hij geen partijnaam nodig heeft om te werken;
-- hij niet alleen grappig is door rare taal;
-- hij precies één onverwachte conclusie heeft;
-- hij de politieke situatie scherper maakt in plaats van verwarring te veroorzaken.
+- welk politiek probleem bestaat;
+- welke maatschappelijke groepen geraakt worden;
+- welke macht of middelen gebruikt worden;
+- welke keuze hij heeft;
+- welke directe prijs wordt gevraagd;
+- welk latere probleem kan ontstaan.
 
-Als een grap uitleg nodig heeft:
+## Persiflage en realisme
 
-1. maak het onderwerp concreter;
-2. verkort de aanloop;
-3. haal onbekende termen weg;
-4. schrijf een duidelijkere verwachte uitkomst;
-5. schrap de grap als de omkering daarna nog steeds voorkennis vereist.
+Een persiflage kan iets beklemtonen dat het echte onderwerp herkenbaar maakt, maar het mag niet:
 
-## Afkeurtcriteria
+- een bestaande echte partij als fictieve partner impliceren;
+- een feitelijke beschuldiging presenteren als waar;
+- een echt incidenteel gevolg als feitelijke uitspraak gebruiken;
+- kwetsbare groepen belachelijk maken;
+- een complex dilemma vervangen door een eenzijdige grap.
 
-Herschrijf of verwijder de grap wanneer:
+## Nederlandse schrijfregels
 
-- hij grammaticaal onduidelijk is;
-- hij willekeurige nieuwe woorden gebruikt;
-- hij alleen werkt als de lezer een echte persoon of partij kent;
-- hij een kwetsbare groep belachelijk maakt;
-- hij meerdere omkeringen in één zin heeft;
-- hij een grap vertelt in plaats van een situatie op te leveren;
-- hij de punchline pas in een tweede zin verklaart;
-- hij geen herkenbare tegenstrijdigheid bevat.
+- Schrijf volledige zinnen.
+- Gebruik natuurlijke werkwoorden en volgorde.
+- Vermijd rariteiten zoals verzonnen namen zonder politieke functie.
+- Vermijd onlogische taalkundige samenstellingen.
+- Vermijd te veel mededelingen in één zin.
+- Noem een duidelijk beleid, object, persoon of instantie.
+- Lees de tekst als spelbericht in een echte fictieve krant, niet als schets voor een comedyshow.
 
-Geraadpleegde bronnen:
+## Afkeurcriteria
 
-- Stanford Encyclopedia of Philosophy, “Humor": https://plato.stanford.edu/entries/humor/
-- John Vorhaus, *The Comic Toolbox: How to Be Funny Even If You're Not*, 1994.
-- Greg Dean, *Step by Step to Stand-Up Comedy*, 2e editie, 2000.
+Herschrijf of verwijder de persiflage als:
+
+- de grap los staat van het dilemma;
+- de tekst alleen grappig wordt door rare woorden;
+- de keuze te willekeurig is;
+- het effect niet logisch volgt uit het beleid;
+- de speler de echte politieke afruil niet meer ziet;
+- het officiële verhaal als onprofessioneel, kinderachtig of niet geloofwaardig klinkt;
+- er een voetnoot of latere uitleg nodig is om de situatie te begrijpen.
+
+## `used`-status
+
+Voor echte dilemma's betekent `used=0`:
+
+- het onderwerp is ingevoerd;
+- er is nog geen persiflage-dilemma uit geschreven.
+
+`used=1` betekent:
+
+- uit dit echte dilemma is tenminste één fictief persiflage-dilemma gemaakt;
+- het fictieve dossier kan later worden gebruikt in de game;
+- het echte bronrecord wordt niet direct getoond.
+
+## Bronnen voor schrijfstijl
+
+- Echte politieke onderwerpen en satirische procedures mogen worden gebruikt als inspiratie.
+- Concrete stand-uptechnieken zijn optioneel, maar mogen nooit zichtbaar worden gemaakt als de presentatie van de grap.
+- De hoofdbron voor kwaliteit is geloofwaardigheid binnen de fictieve wereld.
 
 Geraadpleegd op 27 december 2026.

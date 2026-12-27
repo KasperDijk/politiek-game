@@ -2,9 +2,9 @@
 
 **Status:** Inhoudsrepertoire voor humor en satirische uitwerking.
 
-**Huidige catalogus:** op 27 december 2026 herschreven vanuit de echte dilemma-catalogus volgens `schrijfwijzer.md`. Willekeurige, kinderachtige of uitlegafhankelijke teksten zijn vervangen.
+**Huidige catalogus:** alle records moeten als geloofwaardige fictieve gamecontent worden gepresenteerd. Ze mogen subtiele bureaucratische, ironische of absurde humor bevatten, maar blijven verklarbare politieke dilemma's. De echte bronrecord wordt nooit direct getoond.
 
-Deze map bevat satire en fictieve vertalingen van echte dilemma's. Alle Persiflage-records moeten herleidbaar zijn naar een of meer bronrecords in `../real-dilemmas/dilemmas.csv`.
+Deze map bevat geloofwaardige fictieve dilemma's die direct in de game als werkelijkheid kunnen worden gepresenteerd. Alle Persiflage-records moeten herleidbaar zijn naar een of meer bronrecords in `../real-dilemmas/dilemmas.csv`.
 
 ## Gebruik
 

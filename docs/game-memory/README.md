@@ -46,7 +46,7 @@ De eerstvolgende stap is het playtesten van de v0.1-demo: kies standpunten, lees
 
 ## Contentcatalogus
 
-Nieuwe gamekeuzes gebruiken een tweestapsproces: eerst een neutraal bron-dilemma in `content/real-dilemmas/`, daarna de satirische vertaling in `content/persiflage/`. Beide catalogussen gebruiken `used=0/1`.
+Nieuwe gamekeuzes gebruiken een tweestapsproces: eerst een neutraal bron-dilemma in `content/real-dilemmas/`, daarna een geloofwaardig fictief persiflage-dilemma in `content/persiflage/`. Alleen het tweede record wordt aan spelers getoond.
 
 ## Statuslabels
 

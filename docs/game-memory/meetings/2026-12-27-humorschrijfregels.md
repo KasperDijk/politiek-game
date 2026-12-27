@@ -6,10 +6,11 @@ De humorinstructies gaan uitsluitend over het schrijven van grappen.
 
 Ze bevatten geen eisen over de visuele presentatie van humor, interfaceplaatsing, kaartstijlen, popups, animaties of andere weergavevormen.
 
-## Kernregels
+## Kernregels voor persiflage-dilemma's
 
-- Een grap moet zelfstandig begrijpelijk zijn.
-- Een grap hoeft geen uitleg, voetnoot of lore te hebben.
+- Een persiflage-dilemma moet als fictieve politieke werkelijkheid werken.
+- Humorstijl is subtiel, geloofwaardig en voortgekomen uit een bureaucratisch, bestuurlijk of maatschappelijk gevolg.
+- De echte bron mag nooit direct worden getoond.
 - Gebruik natuurlijke Nederlandse zinnen.
 - Kies een concreet onderwerp, een verwachting en één onverwachte omkering.
 - Vermijd rariteiten die alleen grappig zijn door onbegrijpelijke taal.
