@@ -98,5 +98,4 @@ De mechanic mag pas worden toegevoegd als zinnen echt invloed hebben op de campa
 - Directe en vertraagde gevolgen moeten zichtbaar zijn.
 - Een keuze moet in minstens twee dimensies interessante spanning geven.
 - Sterke gevolgen moeten uitleg krijgen.
-- Onderliggende berekeningen moeten voorkomend geweld of determinisme vermijden.
 

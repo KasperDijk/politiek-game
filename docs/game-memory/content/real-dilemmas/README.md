@@ -8,10 +8,10 @@ Deze map bevat geen persiflage of directe gamecopy; hier worden alleen echte pol
 
 Ieder dilemma heeft een `used`-waarde:
 
-- `0` = nog niet gebruikt voor een in-game keuze of verhaalgebeurtenis;
+- `0` = nog niet gebruikt als bron voor een gekoppeld fictief dilemma;
 - `1` = uit dit onderwerp is ten minste één geloofwaardig fictief persiflage-dilemma geschreven.
 
-Een bestaande casus mag alleen worden gemarkeerd op `1` als er een geloofwaardig fictief persiflage-dilemma uit is geschreven en gekoppeld. De echte casus wordt zelf nooit als spelcontent getoond.
+Een bestaande casus mag alleen worden gemarkeerd op `1` als er een geloofwaardig fictief persiflage-dilemma uit is geschreven en gekoppeld. De echte casus wordt zelf nooit als spelcontent getoond; `used` betekent dus niet dat de casus letterlijk in het spel wordt gebruikt.
 
 ## Velden
 

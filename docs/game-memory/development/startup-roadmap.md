@@ -10,6 +10,10 @@ De hoofdvraag van de startupfase is:
 
 > Vinden spelers het overtuigend om standpunten in een partijprogramma te zetten, via verkiezingen zetels te winnen, een coalitie met 76+ zetels te vormen en pas daarna beleidsdilemma's uit te voeren?
 
+## Huidige stand
+
+Op 28 december 2026 bestaat er een interactieve HTML-mockup v0.1. Die mockup is op verzoek gemaakt vóórdat de oorspronkelijke papieren lus is uitgevoerd. Dit is een demonstratie van de flow, maar geen bewijs dat de spelregels of balans werken. De coalitiebouwer ondersteunt nu meerdere partners en vereist 76 zetels voordat de demo doorgaat. Daarna volgt een gerichte playtest; zie de [prototypebeschrijving](../../prototypes/v0.1/README.md).
+
 ## Fase 1  -  conceptvalidatie
 
 Primaire doelgroep: strategie- en simulatiespelers. Secundaire doelgroep: niet politiek geïnteresseerde spelers die maatschappelijke complexiteit en onbedoelde beleidseffecten spelenderwijs kunnen ontdekken.
@@ -31,7 +35,9 @@ Criteria:
 
 ## Fase 2  -  papieren/prototypeklus
 
-**Directe vervolgactie:** speel een eerste politieke cyclus met partijstandpunten, een verkiezingsuitslag, één coalitie met 76+ zetels, een regeerakkoord en pas daarna één beleidsdilemma. Maanden en uitgewerkte vertragingen worden niet gebruikt in dit experiment.
+**Oorspronkelijke vervolgactie:** speel een eerste politieke cyclus met partijstandpunten, een verkiezingsuitslag, één coalitie met 76+ zetels, een regeerakkoord en pas daarna één beleidsdilemma. Maanden en uitgewerkte vertragingen worden niet gebruikt in dit experiment.
+
+**Status:** deze papieren test is niet als uitgevoerd vastgelegd. De uitgebreide HTML-mockup maakt meerderheidsvorming testbaar als interfacegedrag. Dat bewijst nog niet dat de verkiezings- of coalitieregels gebalanceerd zijn; voer een papieren regeltest later alleen uit als de playtest een concrete onzekerheid blootlegt die de mockup niet kan beantwoorden.
 
 Test één complete politieke cyclus met:
 
@@ -48,9 +54,11 @@ Maanden, crises en uitgebreide tijdsvertragingen komen pas nadat deze cyclus beg
 
 De waarden zijn tijdelijk en handmatig aan te passen.
 
-Doel: of de lus interessant en legitiem moeilijk is voordat code wordt gebouwd.
+Doel: toetsen of de spelregels interessant en legitiem moeilijk zijn, onafhankelijk van de vormgeving van de bestaande mockup.
 
 ## Fase 3  -  regels-only browserprototype
+
+**Status:** nog niet gebouwd. De bestaande v0.1-mockup demonstreert de flow, maar is geen rules-only simulatie.
 
 Bouw alleen:
 

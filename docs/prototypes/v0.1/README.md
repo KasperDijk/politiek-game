@@ -1,10 +1,10 @@
-﻿# Koalysje prototype v0.1
+# Koalysje prototype v0.1
 
 **Status:** Experimentele demo-mockups, niet als finale game-UI beschouwen.
 
-## Doel van het volledige spel
+## Beoogde ervaring van het volledige spel
 
-Het volledige spel laat de speler ervaren dat politiek niet alleen gaat over een technisch juiste oplossing, maar over het kiezen van standpunten, het verwerven van verkiezingsmacht en het maken van uitvoerbare coalities.
+De beoogde ervaring is dat politiek niet alleen gaat over een technisch juiste oplossing, maar ook over standpunten, verkiezingsmacht en uitvoerbare coalities. Dit is nog geen vastgestelde overwinningsvoorwaarde.
 
 De speler vormt een partij en probeert:
 
@@ -14,17 +14,17 @@ De speler vormt een partij en probeert:
 - concessies te maken in een regeerakkoord;
 - het afgesproken beleid daarna uit te voeren in maatschappelijke dilemma's.
 
-De speler hoeft het land niet automatisch perfect te maken. Het doel is een persoonlijke koers mogelijk maken ondanks tegenstemmers, partnerverplichtingen, beperkte uitvoeringskracht en maatschappelijke gevolgen.
+De speler hoeft het land niet automatisch perfect te maken. Een mogelijke kernspanning is een eigen politieke koers volgen ondanks tegenstemmers, partnerverplichtingen, beperkte uitvoeringskracht en maatschappelijke gevolgen.
 
 ## Doel van v0.1
 
-v0.1 test de eerste vier politieke fasen voordat maanden of een complete economie worden toegevoegd:
+v0.1 bevat vijf opeenvolgende mockups. Ze demonstreren de politieke cyclus voordat maanden of een complete economie worden toegevoegd:
 
-1. standpunten kiezen;
-2. een partijprogramma samenstellen;
-3. verkiezingen simuleren en zetels verdelen;
-4. een coalitie met 76 zetels en een regeerakkoord bouwen;
-5. Daarna een eerste beleidsdilemma tonen en dat in fase 5 omzetten naar een nieuwsbericht.
+1. standpunten kiezen en een partijprogramma samenstellen;
+2. de verkiezingsuitslag en zetels bekijken;
+3. meerdere coalitiepartners kiezen en een regeerakkoord bekijken;
+4. een eerste beleidsdilemma beantwoorden;
+5. een gevolg tonen in een nieuwsbericht.
 
 Het prototype gebruikt tijdelijke waarden en geen volledige Tweede Kamer-simulatie. Het moet eerst antwoord geven op:
 
@@ -34,6 +34,10 @@ Het prototype gebruikt tijdelijke waarden en geen volledige Tweede Kamer-simulat
 - Kan de speler realistisch tussen coalitiepartners kiezen?
 - Zijn concessies begrijpelijke afruilen?
 - Zijn gekozen standpunten herkenbaar terug te zien in het regeerakkoord en het eerste dilemma?
+
+### Coalitiemeerderheid
+
+De coalitiepagina laat meerdere partners kiezen. De Burgerlijke Alliantie begint met 61 zetels. Daardoor brengt iedere huidige voorbeeldpartner afzonderlijk de coalitie boven 76: JA21 levert 19 zetels, CDA 24 en VVD 26. Dit is een tijdelijke demo-instelling, geen gebalanceerde of volledige verdeling van de 150 Kamerzetels.
 
 ## v0.1 inhoud
 
@@ -73,7 +77,7 @@ Open `index.html` in een browser.
 - `mockups/01-overnzicht.html` - startfase, standpunten en partijprogramma;
 - `mockups/02-beleidskaarten.html` - verkiezing en zetelresultaat;
 - `mockups/03-coalitiekamer.html` - coalitie en regeerakkoord;
-- `mockups/04-maandresultaat.html` - eerste beleidsdilemma na de coalitie;
+- `mockups/04-beleidsdilemma.html` - eerste beleidsdilemma na de coalitie;
 - `mockups/05-nieuws.html` - fase 5, het consequentieartikel op basis van een arbitraire totalewaarde.
 
 

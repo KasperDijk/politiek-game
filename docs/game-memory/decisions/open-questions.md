@@ -46,6 +46,7 @@
 ### Content
 
 - [ ] Hoeveel partijen worden in versie 1 ondersteund? Ten minste drie coalitiepartners naast minder relevante partijopties wordt onderzocht.
+- [ ] Hoe worden de verkiezingszetels over alle partijen verdeeld zodat het totaal 150 is? De 61 zetels voor de Burgerlijke Alliantie en de huidige partnerzetels zijn uitsluitend voorbeeldwaarden voor v0.1.
 - [ ] Welk minimaal en maximaal partijgewicht maakt samenwerking, blokkade of weigering interessant zonder binair te worden?
 - [ ] Welke definitieve formule bepaalt in fase 5 de coalitie-, concessie- en keuzewaarde van een consequentieartikel?
 - [ ] Welke concrete concessies worden aangeboden door een goede, pragmatische en onwelgevallige coalitiepartner?

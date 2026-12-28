@@ -21,6 +21,7 @@ Lees voor nieuwe ontwerpwerkzaamheden:
 
 ## Archief
 
+- [`2026-12-28-geheugenreview.md`](2026-12-28-geheugenreview.md)
 - [`2026-12-27-brainstorm-en-structuur.md`](2026-12-27-brainstorm-en-structuur.md)
 - [`2026-12-27-dilemmacatalogus.md`](2026-12-27-dilemmacatalogus.md)
 - [`2026-12-27-partijprofielen-en-instrumenten.md`](2026-12-27-partijprofielen-en-instrumenten.md)
