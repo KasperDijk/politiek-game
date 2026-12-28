@@ -6,7 +6,7 @@
 
 De speler doorloopt:
 
-`standpunt â†’ partijprogramma â†’ verkiezing â†’ zetels â†’ coalitie â†’ regeerakkoord â†’ beleidsdilemma â†’ volgend besluit`
+`standpunt → partijprogramma → verkiezing → zetels → coalitie → regeerakkoord → beleidsdilemma → later gevolgbericht`
 
 De kerntwijfel is: welke partijidentiteit bouw ik op, hoeveel macht verkrijg ik, welke concessies neem ik aan en kan ik daarna mijn beleid uitvoeren?
 
@@ -19,6 +19,7 @@ De kerntwijfel is: welke partijidentiteit bouw ik op, hoeveel macht verkrijg ik,
 5. Coalitiebouwer: een meerderheid van 76+ wordt gezocht.
 6. Regeerakkoord: gezamenlijke standpunten, concessies en uitvoeringsgrenzen worden vastgelegd.
 7. Beleidsdilemma's: pas na de coalitie komen speelbare maatschappelijke keuzes.
+8. Gevolgbericht: een latere nieuws- of krantenfase toont een gevolg van een eerdere keuze. De selectieformule uit v0.1 is tijdelijk; zie de [open vragen](../decisions/open-questions.md).
 
 ## Maandronde
 
@@ -102,4 +103,5 @@ Een cyclus is goed ontworpen wanneer een speler zonder formulekennis kan beantwo
 - Welke concessies deed ik voor een coalitie?
 - Welk beleid kon ik na het regeerakkoord nog uitvoeren?
 - Waarom ontstond een volgend dilemma vanuit mijn eerdere keuze?
+- Welk gevolg van mijn beleidskeuze werd later zichtbaar?
 

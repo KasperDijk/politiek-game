@@ -14,7 +14,7 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`systems/standpoint-points.md`](systems/standpoint-points.md)  -  positieve en negatieve standpuntpunten voor latere keuzes.
 - [`systems/policy-instruments-v1.md`](systems/policy-instruments-v1.md)  -  eerste zeven beleidsinstrumenten voor SP, VVD, PvdAâ€“GroenLinks, CDA en JA21.
 - [`world/party-profiles-v1.md`](world/party-profiles-v1.md)  -  voorlopige thema-profielen voor de vijf fictieve/verkiezingsgeïnspireerde partijtypen.
-- [`content/real-dilemmas/README.md`](content/real-dilemmas/README.md)  -  10 neutrale politieke en geopolitieke dilemma's met `used=0/1`.
+- [`content/real-dilemmas/README.md`](content/real-dilemmas/README.md)  -  neutrale politieke en geopolitieke bron-dilemma's; `used=1` betekent dat een bron aan fictieve spelcontent is gekoppeld, niet dat de echte casus in het spel verschijnt.
 - [`content/consequentie-artikelen/README.md`](content/consequentie-artikelen/README.md) - latere kranten-/gevolgsberichten met referentiewaarden.
 - [`content/persiflage/README.md`](content/persiflage/README.md)  -  persiflages en satirische spelkeuzes. De eerste catalogus bevat 20 records, elk gekoppeld aan een bron-dilemma.
 - [`meetings/README.md`](meetings/README.md)  -  vergader-notities, alternatieven en eigen redenering.
@@ -34,16 +34,16 @@ Dit dossier is het langdurige geheugen van het spelontwerp. Het is de leidende b
 - [`development/architecture-and-roadmap.md`](development/architecture-and-roadmap.md)  -  technische richtingen, toegankelijkheid, validatie en fasering.
 - [`development/research-foundations.md`](development/research-foundations.md)  -  onderbouwde ontwerpconcepten en toegangscriteria.
 - [`development/playtest-protocol.md`](development/playtest-protocol.md)  -  gebruikersonderzoek, iteratie en meetprotocol.
-- [`decisions/decision-log.md`](decisions/decision-log.md)  -  vastgelegde designbesluiten in chronologische vorm.
+- [`decisions/decision-log.md`](decisions/decision-log.md)  -  blijvende ontwerpafspraken, met hun scope en verwijzing naar de actuele bron.
 - [`decisions/open-questions.md`](decisions/open-questions.md)  -  onbeantwoorde ontwerpvragen en beslisexperimenten.
 
 ## Huidige ontwerpfase
 
-Een eerste interactieve demo van **Koalysje** staat in [`docs/prototypes/v0.1/`](../../prototypes/v0.1/). Het prototype test vier duidelijke fasen: partijprogramma, verkiezingsuitslag, coalitie met regeerakkoord en het eerste beleidsdilemma.
+Een eerste interactieve demo van **Koalysje** staat in [`docs/prototypes/v0.1/`](../../prototypes/v0.1/). De vijf mockups tonen achtereenvolgens partijprogramma, verkiezingsuitslag, coalitie en regeerakkoord, een beleidsdilemma en een gevolgbericht. De demo is experimenteel en valideert nog niet alle onderliggende regels; de verkiezingsuitslag en zetelaantallen zijn vaste voorbeeldwaarden.
 
 
 
-De eerstvolgende stap is het playtesten van de v0.1-demo: kies standpunten, lees het verkiezingsresultaat, vorm een meerderheid en maak een concreet regeerakkoord. Pas daarna worden maanden, crises en vertraagde effecten uitgebreid.
+De coalitiebouwer ondersteunt nu meerdere partners en blokkeert doorgaan tot de coalitie 76 zetels heeft. De volgende stap is de bestaande demo gericht playtesten; bouw geen extra features voordat de bevindingen een concrete behoefte laten zien. Tijdelijke demo-waarden gelden niet als gevalideerde spelbalans.
 
 ## Contentcatalogus
 

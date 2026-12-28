@@ -4,7 +4,23 @@
 
 ## Doel
 
-Ontdek of spelers de kernlus begrijpen, betekenisvolle politieke keuzes zien en de gevolgen na een maandronde kunnen verklaren.
+Ontdek of spelers de kernlus begrijpen, betekenisvolle politieke keuzes zien en gevolgen aan eerdere keuzes kunnen koppelen. Gebruik de teststappen die passen bij de huidige prototypefase.
+
+## Eerstvolgende test: v0.1-demo
+
+**Status:** Gepland; nog niet uitgevoerd. Test de bestaande demo voordat nieuwe features worden toegevoegd.
+
+Laat een speler zonder uitgebreide uitleg:
+
+1. standpunten kiezen en in eigen woorden de partij-identiteit beschrijven;
+2. de vaste verkiezingsuitslag en het verschil tussen stemmen en zetels uitleggen;
+3. meerdere partners kiezen, de coalitie op minstens 76 zetels brengen en uitleggen waarom doorgaan eerder niet mogelijk was;
+4. een concessie en beleidsreactie kiezen;
+5. vertellen welk gevolg het nieuwsbericht laat zien en welke eerdere keuze eraan voorafging.
+
+Noteer waar de speler aarzelt, een vaste uitkomst voor een keuze aanziet, de meerderheidsgrens niet begrijpt of het gevolg niet aan eerdere keuzes kan koppelen. De fase-5-waarden zijn arbitrair: toets of de selectie begrijpelijk is, niet of de balans klopt.
+
+Deze test toetst geen maandcyclus, crisisprioritering, echte verkiezingsberekening of definitieve balans. Voeg na de test alleen vervolgwerk toe als een concrete waarneming dat rechtvaardigt; gebruik anders de bestaande open vragen als backlog.
 
 ## Doelgroepen
 
@@ -14,7 +30,7 @@ Ontdek of spelers de kernlus begrijpen, betekenisvolle politieke keuzes zien en 
 - spelers die assistechnologie gebruiken;
 - spelers die snel willen spelen versus spelers die lang willen analyseren.
 
-## Kernmomenten
+## Kernmomenten voor latere iteraties
 
 1. lees het rondestadus;
 2. onderscheid centrale crisis van achtergronddilemma's;
